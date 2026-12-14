@@ -1,6 +1,6 @@
 # 100-phase delivery ledger
 
-Implementation is not execution evidence. `implemented-unverified` means a related deliverable exists; `platform-gated` requires additional implementation or a target environment. `planned` is not completed. See GitHub Actions for exact-revision proof.
+`verified` refers to evidence at the recorded commit, not a blanket claim about future revisions. `implemented-unverified` means a related deliverable exists. `platform-gated` and `planned` remain open. See [acceptance evidence](ACCEPTANCE.md).
 
 - 001 · Inventory baseline — implemented-unverified
 - 002 · Create feature branch — implemented-unverified
@@ -27,8 +27,8 @@ Implementation is not execution evidence. `implemented-unverified` means a relat
 - 023 · Implement module lifecycle — implemented-unverified
 - 024 · Create Kbuild — implemented-unverified
 - 025 · Document matching headers — implemented-unverified
-- 026 · Compile module on CI — platform-gated
-- 027 · Verify module metadata — implemented-unverified
+- 026 · Compile module on CI — verified (commit 38562cb47f37)
+- 027 · Verify module metadata — verified (commit 38562cb47f37)
 - 028 · Boot snapshot VM — platform-gated
 - 029 · Test read in VM — platform-gated
 - 030 · Test unload and rollback — platform-gated

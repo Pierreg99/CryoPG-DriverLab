@@ -308,17 +308,23 @@
     "id": 26,
     "stage": "Linux",
     "task": "Compile module on CI",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "verified",
+    "evidence": [
+      "docs/ACCEPTANCE.md",
+      ".github/workflows/ci.yml"
+    ],
+    "verified_commit": "38562cb47f37cd71497a338ce72e97e87dada115"
   },
   {
     "id": 27,
     "stage": "Linux",
     "task": "Verify module metadata",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
+      "docs/ACCEPTANCE.md",
       ".github/workflows/ci.yml"
-    ]
+    ],
+    "verified_commit": "38562cb47f37cd71497a338ce72e97e87dada115"
   },
   {
     "id": 28,

@@ -33,3 +33,5 @@ C SDK: 12 bounded virtual profiles; C++ CLI; safe Rust model; browser simulator.
 
 ## Platform expansion
 [Subsystem models](include/cryo/models.h) · [QEMU guest](simulation/qemu/README.md) · [Windows WDK](drivers/windows/README.md) · [Android Binder](drivers/android/README.md) · [Security review](docs/SECURITY-REVIEW.md) · [Platform guide DE/EN](docs/PLATFORM-EXPANSION.md)
+
+[Acceptance record / Abnahmeprotokoll](docs/ACCEPTANCE.md)
