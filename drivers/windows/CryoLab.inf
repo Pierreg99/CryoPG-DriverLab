@@ -1,0 +1,38 @@
+[Version]
+Signature="$WINDOWS NT$"
+Class=System
+ClassGuid={4d36e97d-e325-11ce-bfc1-08002be10318}
+Provider=%Provider%
+CatalogFile=CryoLab.cat
+DriverVer=12/14/2026,0.2.0.0
+PnpLockdown=1
+[DestinationDirs]
+DefaultDestDir=13
+[Manufacturer]
+%Provider%=Models,NTamd64
+[Models.NTamd64]
+%Device%=Install,Root\CryoLabVirtual
+[Install.NT]
+CopyFiles=Files
+[Files]
+CryoLab.sys
+[Install.NT.Services]
+AddService=CryoLab,0x00000002,Service
+[Service]
+DisplayName=%Device%
+ServiceType=1
+StartType=3
+ErrorControl=1
+ServiceBinary=%13%\CryoLab.sys
+[Install.NT.Wdf]
+KmdfService=CryoLab,WdfSection
+[WdfSection]
+KmdfLibraryVersion=$KMDFVERSION$
+[SourceDisksNames]
+1=%Disk%,,,
+[SourceDisksFiles]
+CryoLab.sys=1
+[Strings]
+Provider="CryoPG"
+Device="CryoPG Virtual Lab Device"
+Disk="CryoPG Lab Media"

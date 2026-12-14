@@ -1,2 +1,2 @@
-# Android HAL contract
-AIDL interface sketch for a read-only virtual device. Not a registered HAL, not VINTF-stable, not an APK and not an Android kernel module. AOSP integration requires a service implementation, Soong configuration, SELinux policy, manifest and device tests. The portable SDK is the executable training model.
+# Android Binder lab
+Experimental read-only NDK Binder service, AIDL and Soong target. Copy this directory into an AOSP source tree, build `m cryopg-virtual-device-lab` after environment setup. Unstable AIDL is deliberately not a production VINTF HAL. Service registration is gated by target SELinux policy; no permissive mode or broad permissions. A product-specific service domain, service_contexts mapping, client allowlist, init integration, stable versioned/frozen AIDL and VINTF declarations must be reviewed together. Emulator build, registration and boundary tests remain unverified. No APK, physical hardware access or flashing provided.

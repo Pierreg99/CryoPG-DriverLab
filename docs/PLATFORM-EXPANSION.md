@@ -1,0 +1,4 @@
+# Platform expansion / Plattform-Erweiterung
+Portable models: USB descriptor validation, PCIe BAR, HID boot report, synthetic bus ticks, I2C register loopback, SPI loopback, UART FIFO, framebuffer, block queue, packet queue, PCM ring. These are bounded educational models, not physical protocol stacks. Build via CMake; run CTest and the virtual benchmark. Sanitizer and fuzz jobs exercise malformed inputs.
+Linux: ephemeral QEMU guest smoke test and metadata check. Windows: WDK project, INF, read-only KMDF queue and UMDF reference source. Android: experimental AIDL Binder NDK service and Soong, stable HAL integration pending.
+DE: Plattformtests, reale Hardwaremessungen, Signierung, SELinux/VINTF und Release-Freigabe bleiben getrennte Nachweise. Keine produktive Installation. Browser-Test prüft Interaktion, Labels, Fokus und Statusmeldungen, keine vollständige WCAG-Zertifizierung.

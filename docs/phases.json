@@ -315,8 +315,10 @@
     "id": 27,
     "stage": "Linux",
     "task": "Verify module metadata",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      ".github/workflows/ci.yml"
+    ]
   },
   {
     "id": 28,
@@ -383,29 +385,37 @@
     "id": 35,
     "stage": "Windows",
     "task": "Create WDK project",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      "drivers/windows/CryoLab.vcxproj"
+    ]
   },
   {
     "id": 36,
     "stage": "Windows",
     "task": "Create INF",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      "drivers/windows/CryoLab.inf"
+    ]
   },
   {
     "id": 37,
     "stage": "Windows",
     "task": "Add I/O queue",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      "drivers/windows/driver.c"
+    ]
   },
   {
     "id": 38,
     "stage": "Windows",
     "task": "Add UMDF sample",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      "drivers/windows/umdf/driver.cpp"
+    ]
   },
   {
     "id": 39,
@@ -449,15 +459,19 @@
     "id": 43,
     "stage": "Android & Embedded",
     "task": "Implement Android service",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      "drivers/android/service.cpp"
+    ]
   },
   {
     "id": 44,
     "stage": "Android & Embedded",
     "task": "Configure Soong",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      "drivers/android/Android.bp"
+    ]
   },
   {
     "id": 45,
@@ -501,8 +515,11 @@
     "id": 49,
     "stage": "Android & Embedded",
     "task": "Implement I2C/SPI/UART model",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      "src/models.c",
+      "tests/test_models.c"
+    ]
   },
   {
     "id": 50,
@@ -567,36 +584,51 @@
     "id": 55,
     "stage": "Hardware buses",
     "task": "Add USB descriptors",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      "src/models.c",
+      "tests/test_models.c"
+    ]
   },
   {
     "id": 56,
     "stage": "Hardware buses",
     "task": "Implement PCIe BAR model",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      "src/models.c",
+      "tests/test_models.c"
+    ]
   },
   {
     "id": 57,
     "stage": "Hardware buses",
     "task": "Add HID report parser",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      "src/models.c",
+      "tests/test_models.c"
+    ]
   },
   {
     "id": 58,
     "stage": "Hardware buses",
     "task": "Implement bus timing",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      "src/models.c",
+      "tests/test_models.c"
+    ]
   },
   {
     "id": 59,
     "stage": "Hardware buses",
     "task": "Fuzz parsers",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      "tests/fuzz_usb.c",
+      ".github/workflows/ci.yml"
+    ]
   },
   {
     "id": 60,
@@ -661,36 +693,50 @@
     "id": 65,
     "stage": "Subsystems",
     "task": "Add framebuffer model",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      "src/models.c",
+      "tests/test_models.c"
+    ]
   },
   {
     "id": 66,
     "stage": "Subsystems",
     "task": "Add block queue",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      "src/models.c",
+      "tests/test_models.c"
+    ]
   },
   {
     "id": 67,
     "stage": "Subsystems",
     "task": "Add packet queue",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      "src/models.c",
+      "tests/test_models.c"
+    ]
   },
   {
     "id": 68,
     "stage": "Subsystems",
     "task": "Add PCM ring",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      "src/models.c",
+      "tests/test_models.c"
+    ]
   },
   {
     "id": 69,
     "stage": "Subsystems",
     "task": "Add performance fixtures",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      "benchmarks/model_bench.c"
+    ]
   },
   {
     "id": 70,
@@ -811,8 +857,11 @@
     "id": 80,
     "stage": "Studio & Rust",
     "task": "Add real browser accessibility test",
-    "status": "planned",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      "tests/browser.html",
+      ".github/workflows/ci.yml"
+    ]
   },
   {
     "id": 81,
@@ -898,8 +947,10 @@
     "id": 89,
     "stage": "Security & QA",
     "task": "Add sanitizer CI",
-    "status": "planned",
-    "evidence": []
+    "status": "implemented-unverified",
+    "evidence": [
+      ".github/workflows/ci.yml"
+    ]
   },
   {
     "id": 90,

@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><title>Driver Studio browser check</title><body><p id="result">PENDING</p><iframe title="Studio" src="../apps/driver-studio/index.html"></iframe><script>
+document.querySelector("iframe").addEventListener("load",()=>{
+const d=document.querySelector("iframe").contentDocument;const $=id=>d.getElementById(id);
+try{if(!d.querySelector('label[for="profile"]')||$("profile").options.length!==12||!$("log").hasAttribute("aria-live"))throw Error("accessible controls");
+$("profile").focus();if(d.activeElement!==$("profile"))throw Error("focus");
+$("start").click();$("io").click();if($("state").textContent!=="active"||$("count").textContent!=="2")throw Error("roundtrip");
+$("fault").click();$("io").click();if($("state").textContent!=="fault"||$("errors").textContent!=="1")throw Error("fault");
+$("reset").click();if($("state").textContent!=="ready")throw Error("reset");
+document.getElementById("result").textContent="CRYO_BROWSER_PASS";
+}catch(e){document.getElementById("result").textContent="CRYO_BROWSER_FAIL "+e.message;}
+});
+</script></body>

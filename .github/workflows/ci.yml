@@ -33,4 +33,32 @@ jobs:
       - uses: actions/checkout@v4
       - run: sudo apt-get update && sudo apt-get install -y linux-headers-$(uname -r)
       - run: make -C drivers/linux
-
+      - run: modinfo drivers/linux/cryolab.ko
+  sanitizers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -S . -B build -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++ "-DCMAKE_C_FLAGS=-fsanitize=address,undefined -fno-omit-frame-pointer" "-DCMAKE_CXX_FLAGS=-fsanitize=address,undefined -fno-omit-frame-pointer"
+      - run: cmake --build build
+      - run: ctest --test-dir build --output-on-failure
+      - run: clang -g -O1 -fsanitize=fuzzer,address,undefined -Iinclude src/models.c tests/fuzz_usb.c -o build/fuzz-usb
+      - run: build/fuzz-usb -runs=10000
+  qemu-guest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y linux-headers-$(uname -r) qemu-system-x86 busybox-static cpio
+      - run: make -C drivers/linux
+      - run: sudo bash simulation/qemu/run.sh
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/cryolab-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8765/tests/browser.html >/dev/null && break; sleep 1; done
+          google-chrome --headless --disable-gpu --virtual-time-budget=5000 --dump-dom http://127.0.0.1:8765/tests/browser.html > /tmp/cryolab-browser.html
+          grep -q '<p id="result">CRYO_BROWSER_PASS</p>' /tmp/cryolab-browser.html
