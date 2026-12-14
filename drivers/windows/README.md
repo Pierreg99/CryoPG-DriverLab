@@ -1,2 +1,2 @@
-# Windows KMDF reference
-Source-only minimal PnP device-add callback; no I/O queue, INF, WDK project or signed package is provided. Integrate into a Microsoft WDK KMDF project and compile in a Windows test VM. UMDF and signed installation are future work. Never disable signing or install on a production host for this lab.
+# Windows Driver Lab
+KMDF project and INF for a fictional root-enumerated device; read-only queue returns a constant string. Use Visual Studio with matching WDK and run `msbuild CryoLab.vcxproj /p:Configuration=Debug /p:Platform=x64` from this directory. The UMDF 2 C++ reference is separate source-only and needs a UMDF project and INF. Neither package is verified or signed. WDK build and INF validation are manual gates, not the portable Windows CMake job. No install or signing bypass is performed. Validate access control, device interface, PnP and signed package in a disposable Windows VM before any deployment.

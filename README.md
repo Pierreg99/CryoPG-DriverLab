@@ -28,5 +28,8 @@ python3 tools/check_repo.py
 Run `build/driver-studio --simulate usb` (adjust executable path for multi-config generators). Open `apps/driver-studio/index.html` locally for the offline UI; GitHub does not execute this HTML in the source viewer.
 
 ## Evidence & boundaries
-C SDK: 12 bounded virtual profiles; C++ CLI; safe Rust model; browser simulator. Linux: read-only virtual kernel module source. Windows: KMDF source only. Android: AIDL contract only. Embedded: GPIO model. Actual protocol stacks, driver installation, signing, hardware compatibility and release approval are not claimed. See [security](SECURITY.md), [agents](AGENTS.md), and [phase ledger](docs/phases.json). SDK state is single-owner; callers must serialize access. No real hardware I/O.
+C SDK: 12 bounded virtual profiles; C++ CLI; safe Rust model; browser simulator. Linux: read-only virtual kernel module source. Windows: KMDF project and INF, UMDF reference source (WDK unverified). Android: experimental AIDL Binder service (AOSP unverified). Embedded: GPIO and portable I2C/SPI/UART models. Actual protocol stacks, driver installation, signing, hardware compatibility and release approval are not claimed. See [security](SECURITY.md), [agents](AGENTS.md), and [phase ledger](docs/phases.json). SDK state is single-owner; callers must serialize access. No real hardware I/O.
 
+
+## Platform expansion
+[Subsystem models](include/cryo/models.h) · [QEMU guest](simulation/qemu/README.md) · [Windows WDK](drivers/windows/README.md) · [Android Binder](drivers/android/README.md) · [Security review](docs/SECURITY-REVIEW.md) · [Platform guide DE/EN](docs/PLATFORM-EXPANSION.md)

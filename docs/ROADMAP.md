@@ -1,6 +1,6 @@
 # 100-phase delivery ledger
 
-Implementation is not execution evidence. Status `implemented-unverified` means a related deliverable exists; `platform-gated` requires additional implementation or a target environment. `planned` is not completed.
+Implementation is not execution evidence. `implemented-unverified` means a related deliverable exists; `platform-gated` requires additional implementation or a target environment. `planned` is not completed. See GitHub Actions for exact-revision proof.
 
 - 001 · Inventory baseline — implemented-unverified
 - 002 · Create feature branch — implemented-unverified
@@ -28,7 +28,7 @@ Implementation is not execution evidence. Status `implemented-unverified` means 
 - 024 · Create Kbuild — implemented-unverified
 - 025 · Document matching headers — implemented-unverified
 - 026 · Compile module on CI — platform-gated
-- 027 · Verify module metadata — platform-gated
+- 027 · Verify module metadata — implemented-unverified
 - 028 · Boot snapshot VM — platform-gated
 - 029 · Test read in VM — platform-gated
 - 030 · Test unload and rollback — platform-gated
@@ -36,41 +36,41 @@ Implementation is not execution evidence. Status `implemented-unverified` means 
 - 032 · Add DriverEntry — implemented-unverified
 - 033 · Add device callback — implemented-unverified
 - 034 · Document WDK boundary — implemented-unverified
-- 035 · Create WDK project — platform-gated
-- 036 · Create INF — platform-gated
-- 037 · Add I/O queue — platform-gated
-- 038 · Add UMDF sample — platform-gated
+- 035 · Create WDK project — implemented-unverified
+- 036 · Create INF — implemented-unverified
+- 037 · Add I/O queue — implemented-unverified
+- 038 · Add UMDF sample — implemented-unverified
 - 039 · Compile WDK project — platform-gated
 - 040 · Verify signed VM install — platform-gated
 - 041 · Define AIDL contract — implemented-unverified
 - 042 · Document Android boundary — implemented-unverified
-- 043 · Implement Android service — platform-gated
-- 044 · Configure Soong — platform-gated
+- 043 · Implement Android service — implemented-unverified
+- 044 · Configure Soong — implemented-unverified
 - 045 · Add SELinux/VINTF — platform-gated
 - 046 · Test on emulator — platform-gated
 - 047 · Implement GPIO model — implemented-unverified
 - 048 · Test GPIO bounds — implemented-unverified
-- 049 · Implement I2C/SPI/UART model — platform-gated
+- 049 · Implement I2C/SPI/UART model — implemented-unverified
 - 050 · Validate MCU board — platform-gated
 - 051 · Create USB profile — implemented-unverified
 - 052 · Create PCIe profile — implemented-unverified
 - 053 · Create HID profile — implemented-unverified
 - 054 · Create wireless profile — implemented-unverified
-- 055 · Add USB descriptors — platform-gated
-- 056 · Implement PCIe BAR model — platform-gated
-- 057 · Add HID report parser — platform-gated
-- 058 · Implement bus timing — platform-gated
-- 059 · Fuzz parsers — platform-gated
+- 055 · Add USB descriptors — implemented-unverified
+- 056 · Implement PCIe BAR model — implemented-unverified
+- 057 · Add HID report parser — implemented-unverified
+- 058 · Implement bus timing — implemented-unverified
+- 059 · Fuzz parsers — implemented-unverified
 - 060 · Validate real hardware — platform-gated
 - 061 · Create GPU profile — implemented-unverified
 - 062 · Create storage profile — implemented-unverified
 - 063 · Create network profile — implemented-unverified
 - 064 · Create audio profile — implemented-unverified
-- 065 · Add framebuffer model — platform-gated
-- 066 · Add block queue — platform-gated
-- 067 · Add packet queue — platform-gated
-- 068 · Add PCM ring — platform-gated
-- 069 · Add performance fixtures — platform-gated
+- 065 · Add framebuffer model — implemented-unverified
+- 066 · Add block queue — implemented-unverified
+- 067 · Add packet queue — implemented-unverified
+- 068 · Add PCM ring — implemented-unverified
+- 069 · Add performance fixtures — implemented-unverified
 - 070 · Benchmark actual devices — platform-gated
 - 071 · Implement C++ CLI — implemented-unverified
 - 072 · List profiles — implemented-unverified
@@ -81,7 +81,7 @@ Implementation is not execution evidence. Status `implemented-unverified` means 
 - 077 · Create browser studio — implemented-unverified
 - 078 · Add accessible UI — implemented-unverified
 - 079 · Add browser model tests — implemented-unverified
-- 080 · Add real browser accessibility test — planned
+- 080 · Add real browser accessibility test — implemented-unverified
 - 081 · Test all profiles — implemented-unverified
 - 082 · Test overflow — implemented-unverified
 - 083 · Test alignment — implemented-unverified
@@ -90,7 +90,7 @@ Implementation is not execution evidence. Status `implemented-unverified` means 
 - 086 · Add native CI matrix — implemented-unverified
 - 087 · Add Rust CI — implemented-unverified
 - 088 · Add kernel build job — implemented-unverified
-- 089 · Add sanitizer CI — planned
+- 089 · Add sanitizer CI — implemented-unverified
 - 090 · Run hardware security review — planned
 - 091 · Create SVG icon set — implemented-unverified
 - 092 · Build README cockpit — implemented-unverified

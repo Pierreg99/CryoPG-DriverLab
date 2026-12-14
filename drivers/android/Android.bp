@@ -1,0 +1,17 @@
+aidl_interface {
+    name: "cryopg-virtual-device",
+    srcs: ["aidl/dev/cryopg/driverlab/IVirtualDevice.aidl"],
+    local_include_dir: "aidl",
+    unstable: true,
+    backend: {
+        java: { enabled: false },
+        cpp: { enabled: false },
+        ndk: { enabled: true },
+    },
+}
+cc_binary {
+    name: "cryopg-virtual-device-lab",
+    srcs: ["service.cpp"],
+    shared_libs: ["libbinder_ndk", "cryopg-virtual-device-ndk"],
+    cflags: ["-Wall", "-Wextra"],
+}
