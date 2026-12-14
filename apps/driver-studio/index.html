@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CryoPG Driver Studio</title>
+<link rel="stylesheet" href="studio.css">
+<main><header><img src="../../assets/icons/kernel.svg" alt="" width="56" height="56"><div><h1>CRYO / DRIVER STUDIO</h1><p>Offline virtual hardware console · no device access</p></div></header>
+<section><label for="profile">Simulation profile</label><select id="profile"></select><div class="actions"><button id="start">Start</button><button id="io">Round trip</button><button id="fault">Inject fault</button><button id="reset">Reset</button><button id="stop">Stop</button></div><dl><dt>State</dt><dd id="state"></dd><dt>Operations</dt><dd id="count"></dd><dt>Errors</dt><dd id="errors"></dd></dl><pre id="log" role="status" aria-live="polite"></pre></section></main>
+<script src="model.js"></script><script src="studio.js"></script></html>

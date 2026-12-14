@@ -1,0 +1,2 @@
+# Security / Sicherheit
+Only use the simulator on ordinary hosts. Kernel/WDK/Android/MCU work requires isolated test environments, operator approval, trusted toolchains, signing and rollback. Never disable host protection or expose raw kernel memory. No real device discovery, privileged register writes or production installation is performed by this project. Report vulnerabilities through GitHub private vulnerability reporting if enabled; do not post exploit details publicly.

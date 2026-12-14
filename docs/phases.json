@@ -1,0 +1,1006 @@
+[
+  {
+    "id": 1,
+    "stage": "Foundation",
+    "task": "Inventory baseline",
+    "status": "implemented-unverified",
+    "evidence": [
+      "README.md",
+      "AGENTS.md",
+      "SECURITY.md",
+      "CMakeLists.txt",
+      ".gitignore",
+      "masterclass/de/README.md",
+      "masterclass/en/README.md"
+    ]
+  },
+  {
+    "id": 2,
+    "stage": "Foundation",
+    "task": "Create feature branch",
+    "status": "implemented-unverified",
+    "evidence": [
+      "README.md",
+      "AGENTS.md",
+      "SECURITY.md",
+      "CMakeLists.txt",
+      ".gitignore",
+      "masterclass/de/README.md",
+      "masterclass/en/README.md"
+    ]
+  },
+  {
+    "id": 3,
+    "stage": "Foundation",
+    "task": "Define scope",
+    "status": "implemented-unverified",
+    "evidence": [
+      "README.md",
+      "AGENTS.md",
+      "SECURITY.md",
+      "CMakeLists.txt",
+      ".gitignore",
+      "masterclass/de/README.md",
+      "masterclass/en/README.md"
+    ]
+  },
+  {
+    "id": 4,
+    "stage": "Foundation",
+    "task": "Define threat model",
+    "status": "implemented-unverified",
+    "evidence": [
+      "README.md",
+      "AGENTS.md",
+      "SECURITY.md",
+      "CMakeLists.txt",
+      ".gitignore",
+      "masterclass/de/README.md",
+      "masterclass/en/README.md"
+    ]
+  },
+  {
+    "id": 5,
+    "stage": "Foundation",
+    "task": "Set source layout",
+    "status": "implemented-unverified",
+    "evidence": [
+      "README.md",
+      "AGENTS.md",
+      "SECURITY.md",
+      "CMakeLists.txt",
+      ".gitignore",
+      "masterclass/de/README.md",
+      "masterclass/en/README.md"
+    ]
+  },
+  {
+    "id": 6,
+    "stage": "Foundation",
+    "task": "Set CMake",
+    "status": "implemented-unverified",
+    "evidence": [
+      "README.md",
+      "AGENTS.md",
+      "SECURITY.md",
+      "CMakeLists.txt",
+      ".gitignore",
+      "masterclass/de/README.md",
+      "masterclass/en/README.md"
+    ]
+  },
+  {
+    "id": 7,
+    "stage": "Foundation",
+    "task": "Set Git ignore",
+    "status": "implemented-unverified",
+    "evidence": [
+      "README.md",
+      "AGENTS.md",
+      "SECURITY.md",
+      "CMakeLists.txt",
+      ".gitignore",
+      "masterclass/de/README.md",
+      "masterclass/en/README.md"
+    ]
+  },
+  {
+    "id": 8,
+    "stage": "Foundation",
+    "task": "Define agents",
+    "status": "implemented-unverified",
+    "evidence": [
+      "README.md",
+      "AGENTS.md",
+      "SECURITY.md",
+      "CMakeLists.txt",
+      ".gitignore",
+      "masterclass/de/README.md",
+      "masterclass/en/README.md"
+    ]
+  },
+  {
+    "id": 9,
+    "stage": "Foundation",
+    "task": "Create DE guide",
+    "status": "implemented-unverified",
+    "evidence": [
+      "README.md",
+      "AGENTS.md",
+      "SECURITY.md",
+      "CMakeLists.txt",
+      ".gitignore",
+      "masterclass/de/README.md",
+      "masterclass/en/README.md"
+    ]
+  },
+  {
+    "id": 10,
+    "stage": "Foundation",
+    "task": "Create EN guide",
+    "status": "implemented-unverified",
+    "evidence": [
+      "README.md",
+      "AGENTS.md",
+      "SECURITY.md",
+      "CMakeLists.txt",
+      ".gitignore",
+      "masterclass/de/README.md",
+      "masterclass/en/README.md"
+    ]
+  },
+  {
+    "id": 11,
+    "stage": "SDK",
+    "task": "Define C ABI",
+    "status": "implemented-unverified",
+    "evidence": [
+      "include/cryo/driver.h",
+      "src/driver.c"
+    ]
+  },
+  {
+    "id": 12,
+    "stage": "SDK",
+    "task": "Define states",
+    "status": "implemented-unverified",
+    "evidence": [
+      "include/cryo/driver.h",
+      "src/driver.c"
+    ]
+  },
+  {
+    "id": 13,
+    "stage": "SDK",
+    "task": "Define status codes",
+    "status": "implemented-unverified",
+    "evidence": [
+      "include/cryo/driver.h",
+      "src/driver.c"
+    ]
+  },
+  {
+    "id": 14,
+    "stage": "SDK",
+    "task": "Define profile registry",
+    "status": "implemented-unverified",
+    "evidence": [
+      "include/cryo/driver.h",
+      "src/driver.c"
+    ]
+  },
+  {
+    "id": 15,
+    "stage": "SDK",
+    "task": "Implement initialization",
+    "status": "implemented-unverified",
+    "evidence": [
+      "include/cryo/driver.h",
+      "src/driver.c"
+    ]
+  },
+  {
+    "id": 16,
+    "stage": "SDK",
+    "task": "Implement start/stop",
+    "status": "implemented-unverified",
+    "evidence": [
+      "include/cryo/driver.h",
+      "src/driver.c"
+    ]
+  },
+  {
+    "id": 17,
+    "stage": "SDK",
+    "task": "Implement bounded read",
+    "status": "implemented-unverified",
+    "evidence": [
+      "include/cryo/driver.h",
+      "src/driver.c"
+    ]
+  },
+  {
+    "id": 18,
+    "stage": "SDK",
+    "task": "Implement bounded write",
+    "status": "implemented-unverified",
+    "evidence": [
+      "include/cryo/driver.h",
+      "src/driver.c"
+    ]
+  },
+  {
+    "id": 19,
+    "stage": "SDK",
+    "task": "Implement fault transition",
+    "status": "implemented-unverified",
+    "evidence": [
+      "include/cryo/driver.h",
+      "src/driver.c"
+    ]
+  },
+  {
+    "id": 20,
+    "stage": "SDK",
+    "task": "Implement reset",
+    "status": "implemented-unverified",
+    "evidence": [
+      "include/cryo/driver.h",
+      "src/driver.c"
+    ]
+  },
+  {
+    "id": 21,
+    "stage": "Linux",
+    "task": "Define miscdevice scope",
+    "status": "implemented-unverified",
+    "evidence": [
+      "drivers/linux/cryolab.c",
+      "drivers/linux/Makefile",
+      "drivers/linux/README.md"
+    ]
+  },
+  {
+    "id": 22,
+    "stage": "Linux",
+    "task": "Implement read callback",
+    "status": "implemented-unverified",
+    "evidence": [
+      "drivers/linux/cryolab.c",
+      "drivers/linux/Makefile",
+      "drivers/linux/README.md"
+    ]
+  },
+  {
+    "id": 23,
+    "stage": "Linux",
+    "task": "Implement module lifecycle",
+    "status": "implemented-unverified",
+    "evidence": [
+      "drivers/linux/cryolab.c",
+      "drivers/linux/Makefile",
+      "drivers/linux/README.md"
+    ]
+  },
+  {
+    "id": 24,
+    "stage": "Linux",
+    "task": "Create Kbuild",
+    "status": "implemented-unverified",
+    "evidence": [
+      "drivers/linux/cryolab.c",
+      "drivers/linux/Makefile",
+      "drivers/linux/README.md"
+    ]
+  },
+  {
+    "id": 25,
+    "stage": "Linux",
+    "task": "Document matching headers",
+    "status": "implemented-unverified",
+    "evidence": [
+      "drivers/linux/cryolab.c",
+      "drivers/linux/Makefile",
+      "drivers/linux/README.md"
+    ]
+  },
+  {
+    "id": 26,
+    "stage": "Linux",
+    "task": "Compile module on CI",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 27,
+    "stage": "Linux",
+    "task": "Verify module metadata",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 28,
+    "stage": "Linux",
+    "task": "Boot snapshot VM",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 29,
+    "stage": "Linux",
+    "task": "Test read in VM",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 30,
+    "stage": "Linux",
+    "task": "Test unload and rollback",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 31,
+    "stage": "Windows",
+    "task": "Define KMDF scope",
+    "status": "implemented-unverified",
+    "evidence": [
+      "drivers/windows/driver.c",
+      "drivers/windows/README.md"
+    ]
+  },
+  {
+    "id": 32,
+    "stage": "Windows",
+    "task": "Add DriverEntry",
+    "status": "implemented-unverified",
+    "evidence": [
+      "drivers/windows/driver.c",
+      "drivers/windows/README.md"
+    ]
+  },
+  {
+    "id": 33,
+    "stage": "Windows",
+    "task": "Add device callback",
+    "status": "implemented-unverified",
+    "evidence": [
+      "drivers/windows/driver.c",
+      "drivers/windows/README.md"
+    ]
+  },
+  {
+    "id": 34,
+    "stage": "Windows",
+    "task": "Document WDK boundary",
+    "status": "implemented-unverified",
+    "evidence": [
+      "drivers/windows/driver.c",
+      "drivers/windows/README.md"
+    ]
+  },
+  {
+    "id": 35,
+    "stage": "Windows",
+    "task": "Create WDK project",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 36,
+    "stage": "Windows",
+    "task": "Create INF",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 37,
+    "stage": "Windows",
+    "task": "Add I/O queue",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 38,
+    "stage": "Windows",
+    "task": "Add UMDF sample",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 39,
+    "stage": "Windows",
+    "task": "Compile WDK project",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 40,
+    "stage": "Windows",
+    "task": "Verify signed VM install",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 41,
+    "stage": "Android & Embedded",
+    "task": "Define AIDL contract",
+    "status": "implemented-unverified",
+    "evidence": [
+      "drivers/android/aidl/dev/cryopg/driverlab/IVirtualDevice.aidl",
+      "drivers/android/README.md",
+      "drivers/embedded/gpio_sim.h",
+      "tests/test_gpio.c"
+    ]
+  },
+  {
+    "id": 42,
+    "stage": "Android & Embedded",
+    "task": "Document Android boundary",
+    "status": "implemented-unverified",
+    "evidence": [
+      "drivers/android/aidl/dev/cryopg/driverlab/IVirtualDevice.aidl",
+      "drivers/android/README.md",
+      "drivers/embedded/gpio_sim.h",
+      "tests/test_gpio.c"
+    ]
+  },
+  {
+    "id": 43,
+    "stage": "Android & Embedded",
+    "task": "Implement Android service",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 44,
+    "stage": "Android & Embedded",
+    "task": "Configure Soong",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 45,
+    "stage": "Android & Embedded",
+    "task": "Add SELinux/VINTF",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 46,
+    "stage": "Android & Embedded",
+    "task": "Test on emulator",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 47,
+    "stage": "Android & Embedded",
+    "task": "Implement GPIO model",
+    "status": "implemented-unverified",
+    "evidence": [
+      "drivers/android/aidl/dev/cryopg/driverlab/IVirtualDevice.aidl",
+      "drivers/android/README.md",
+      "drivers/embedded/gpio_sim.h",
+      "tests/test_gpio.c"
+    ]
+  },
+  {
+    "id": 48,
+    "stage": "Android & Embedded",
+    "task": "Test GPIO bounds",
+    "status": "implemented-unverified",
+    "evidence": [
+      "drivers/android/aidl/dev/cryopg/driverlab/IVirtualDevice.aidl",
+      "drivers/android/README.md",
+      "drivers/embedded/gpio_sim.h",
+      "tests/test_gpio.c"
+    ]
+  },
+  {
+    "id": 49,
+    "stage": "Android & Embedded",
+    "task": "Implement I2C/SPI/UART model",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 50,
+    "stage": "Android & Embedded",
+    "task": "Validate MCU board",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 51,
+    "stage": "Hardware buses",
+    "task": "Create USB profile",
+    "status": "implemented-unverified",
+    "evidence": [
+      "src/driver.c",
+      "labs/usb/README.md",
+      "labs/pcie/README.md",
+      "labs/hid/README.md",
+      "labs/wireless/README.md"
+    ]
+  },
+  {
+    "id": 52,
+    "stage": "Hardware buses",
+    "task": "Create PCIe profile",
+    "status": "implemented-unverified",
+    "evidence": [
+      "src/driver.c",
+      "labs/usb/README.md",
+      "labs/pcie/README.md",
+      "labs/hid/README.md",
+      "labs/wireless/README.md"
+    ]
+  },
+  {
+    "id": 53,
+    "stage": "Hardware buses",
+    "task": "Create HID profile",
+    "status": "implemented-unverified",
+    "evidence": [
+      "src/driver.c",
+      "labs/usb/README.md",
+      "labs/pcie/README.md",
+      "labs/hid/README.md",
+      "labs/wireless/README.md"
+    ]
+  },
+  {
+    "id": 54,
+    "stage": "Hardware buses",
+    "task": "Create wireless profile",
+    "status": "implemented-unverified",
+    "evidence": [
+      "src/driver.c",
+      "labs/usb/README.md",
+      "labs/pcie/README.md",
+      "labs/hid/README.md",
+      "labs/wireless/README.md"
+    ]
+  },
+  {
+    "id": 55,
+    "stage": "Hardware buses",
+    "task": "Add USB descriptors",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 56,
+    "stage": "Hardware buses",
+    "task": "Implement PCIe BAR model",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 57,
+    "stage": "Hardware buses",
+    "task": "Add HID report parser",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 58,
+    "stage": "Hardware buses",
+    "task": "Implement bus timing",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 59,
+    "stage": "Hardware buses",
+    "task": "Fuzz parsers",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 60,
+    "stage": "Hardware buses",
+    "task": "Validate real hardware",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 61,
+    "stage": "Subsystems",
+    "task": "Create GPU profile",
+    "status": "implemented-unverified",
+    "evidence": [
+      "src/driver.c",
+      "labs/gpu/README.md",
+      "labs/storage/README.md",
+      "labs/network/README.md",
+      "labs/audio/README.md"
+    ]
+  },
+  {
+    "id": 62,
+    "stage": "Subsystems",
+    "task": "Create storage profile",
+    "status": "implemented-unverified",
+    "evidence": [
+      "src/driver.c",
+      "labs/gpu/README.md",
+      "labs/storage/README.md",
+      "labs/network/README.md",
+      "labs/audio/README.md"
+    ]
+  },
+  {
+    "id": 63,
+    "stage": "Subsystems",
+    "task": "Create network profile",
+    "status": "implemented-unverified",
+    "evidence": [
+      "src/driver.c",
+      "labs/gpu/README.md",
+      "labs/storage/README.md",
+      "labs/network/README.md",
+      "labs/audio/README.md"
+    ]
+  },
+  {
+    "id": 64,
+    "stage": "Subsystems",
+    "task": "Create audio profile",
+    "status": "implemented-unverified",
+    "evidence": [
+      "src/driver.c",
+      "labs/gpu/README.md",
+      "labs/storage/README.md",
+      "labs/network/README.md",
+      "labs/audio/README.md"
+    ]
+  },
+  {
+    "id": 65,
+    "stage": "Subsystems",
+    "task": "Add framebuffer model",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 66,
+    "stage": "Subsystems",
+    "task": "Add block queue",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 67,
+    "stage": "Subsystems",
+    "task": "Add packet queue",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 68,
+    "stage": "Subsystems",
+    "task": "Add PCM ring",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 69,
+    "stage": "Subsystems",
+    "task": "Add performance fixtures",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 70,
+    "stage": "Subsystems",
+    "task": "Benchmark actual devices",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 71,
+    "stage": "Studio & Rust",
+    "task": "Implement C++ CLI",
+    "status": "implemented-unverified",
+    "evidence": [
+      "apps/driver-studio/main.cpp",
+      "rust/src/lib.rs",
+      "apps/driver-studio/index.html",
+      "tests/studio.test.cjs"
+    ]
+  },
+  {
+    "id": 72,
+    "stage": "Studio & Rust",
+    "task": "List profiles",
+    "status": "implemented-unverified",
+    "evidence": [
+      "apps/driver-studio/main.cpp",
+      "rust/src/lib.rs",
+      "apps/driver-studio/index.html",
+      "tests/studio.test.cjs"
+    ]
+  },
+  {
+    "id": 73,
+    "stage": "Studio & Rust",
+    "task": "Run profile round trip",
+    "status": "implemented-unverified",
+    "evidence": [
+      "apps/driver-studio/main.cpp",
+      "rust/src/lib.rs",
+      "apps/driver-studio/index.html",
+      "tests/studio.test.cjs"
+    ]
+  },
+  {
+    "id": 74,
+    "stage": "Studio & Rust",
+    "task": "Create Rust crate",
+    "status": "implemented-unverified",
+    "evidence": [
+      "apps/driver-studio/main.cpp",
+      "rust/src/lib.rs",
+      "apps/driver-studio/index.html",
+      "tests/studio.test.cjs"
+    ]
+  },
+  {
+    "id": 75,
+    "stage": "Studio & Rust",
+    "task": "Implement safe Rust bounds",
+    "status": "implemented-unverified",
+    "evidence": [
+      "apps/driver-studio/main.cpp",
+      "rust/src/lib.rs",
+      "apps/driver-studio/index.html",
+      "tests/studio.test.cjs"
+    ]
+  },
+  {
+    "id": 76,
+    "stage": "Studio & Rust",
+    "task": "Add Rust recovery",
+    "status": "implemented-unverified",
+    "evidence": [
+      "apps/driver-studio/main.cpp",
+      "rust/src/lib.rs",
+      "apps/driver-studio/index.html",
+      "tests/studio.test.cjs"
+    ]
+  },
+  {
+    "id": 77,
+    "stage": "Studio & Rust",
+    "task": "Create browser studio",
+    "status": "implemented-unverified",
+    "evidence": [
+      "apps/driver-studio/main.cpp",
+      "rust/src/lib.rs",
+      "apps/driver-studio/index.html",
+      "tests/studio.test.cjs"
+    ]
+  },
+  {
+    "id": 78,
+    "stage": "Studio & Rust",
+    "task": "Add accessible UI",
+    "status": "implemented-unverified",
+    "evidence": [
+      "apps/driver-studio/main.cpp",
+      "rust/src/lib.rs",
+      "apps/driver-studio/index.html",
+      "tests/studio.test.cjs"
+    ]
+  },
+  {
+    "id": 79,
+    "stage": "Studio & Rust",
+    "task": "Add browser model tests",
+    "status": "implemented-unverified",
+    "evidence": [
+      "apps/driver-studio/main.cpp",
+      "rust/src/lib.rs",
+      "apps/driver-studio/index.html",
+      "tests/studio.test.cjs"
+    ]
+  },
+  {
+    "id": 80,
+    "stage": "Studio & Rust",
+    "task": "Add real browser accessibility test",
+    "status": "planned",
+    "evidence": []
+  },
+  {
+    "id": 81,
+    "stage": "Security & QA",
+    "task": "Test all profiles",
+    "status": "implemented-unverified",
+    "evidence": [
+      "tests/test_driver.c",
+      ".github/workflows/ci.yml"
+    ]
+  },
+  {
+    "id": 82,
+    "stage": "Security & QA",
+    "task": "Test overflow",
+    "status": "implemented-unverified",
+    "evidence": [
+      "tests/test_driver.c",
+      ".github/workflows/ci.yml"
+    ]
+  },
+  {
+    "id": 83,
+    "stage": "Security & QA",
+    "task": "Test alignment",
+    "status": "implemented-unverified",
+    "evidence": [
+      "tests/test_driver.c",
+      ".github/workflows/ci.yml"
+    ]
+  },
+  {
+    "id": 84,
+    "stage": "Security & QA",
+    "task": "Test invalid states",
+    "status": "implemented-unverified",
+    "evidence": [
+      "tests/test_driver.c",
+      ".github/workflows/ci.yml"
+    ]
+  },
+  {
+    "id": 85,
+    "stage": "Security & QA",
+    "task": "Test fault recovery",
+    "status": "implemented-unverified",
+    "evidence": [
+      "tests/test_driver.c",
+      ".github/workflows/ci.yml"
+    ]
+  },
+  {
+    "id": 86,
+    "stage": "Security & QA",
+    "task": "Add native CI matrix",
+    "status": "implemented-unverified",
+    "evidence": [
+      "tests/test_driver.c",
+      ".github/workflows/ci.yml"
+    ]
+  },
+  {
+    "id": 87,
+    "stage": "Security & QA",
+    "task": "Add Rust CI",
+    "status": "implemented-unverified",
+    "evidence": [
+      "tests/test_driver.c",
+      ".github/workflows/ci.yml"
+    ]
+  },
+  {
+    "id": 88,
+    "stage": "Security & QA",
+    "task": "Add kernel build job",
+    "status": "implemented-unverified",
+    "evidence": [
+      "tests/test_driver.c",
+      ".github/workflows/ci.yml"
+    ]
+  },
+  {
+    "id": 89,
+    "stage": "Security & QA",
+    "task": "Add sanitizer CI",
+    "status": "planned",
+    "evidence": []
+  },
+  {
+    "id": 90,
+    "stage": "Security & QA",
+    "task": "Run hardware security review",
+    "status": "planned",
+    "evidence": []
+  },
+  {
+    "id": 91,
+    "stage": "Design & Release",
+    "task": "Create SVG icon set",
+    "status": "implemented-unverified",
+    "evidence": [
+      "README.md",
+      "docs/phases.json",
+      "tools/check_repo.py",
+      "assets/icons/kernel.svg"
+    ]
+  },
+  {
+    "id": 92,
+    "stage": "Design & Release",
+    "task": "Build README cockpit",
+    "status": "implemented-unverified",
+    "evidence": [
+      "README.md",
+      "docs/phases.json",
+      "tools/check_repo.py",
+      "assets/icons/kernel.svg"
+    ]
+  },
+  {
+    "id": 93,
+    "stage": "Design & Release",
+    "task": "Link lab guides",
+    "status": "implemented-unverified",
+    "evidence": [
+      "README.md",
+      "docs/phases.json",
+      "tools/check_repo.py",
+      "assets/icons/kernel.svg"
+    ]
+  },
+  {
+    "id": 94,
+    "stage": "Design & Release",
+    "task": "Create 100 phase ledger",
+    "status": "implemented-unverified",
+    "evidence": [
+      "README.md",
+      "docs/phases.json",
+      "tools/check_repo.py",
+      "assets/icons/kernel.svg"
+    ]
+  },
+  {
+    "id": 95,
+    "stage": "Design & Release",
+    "task": "Add structure validator",
+    "status": "implemented-unverified",
+    "evidence": [
+      "README.md",
+      "docs/phases.json",
+      "tools/check_repo.py",
+      "assets/icons/kernel.svg"
+    ]
+  },
+  {
+    "id": 96,
+    "stage": "Design & Release",
+    "task": "Verify CI at commit",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 97,
+    "stage": "Design & Release",
+    "task": "Publish reviewed release",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 98,
+    "stage": "Design & Release",
+    "task": "Sign driver packages",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 99,
+    "stage": "Design & Release",
+    "task": "Complete platform evidence",
+    "status": "platform-gated",
+    "evidence": []
+  },
+  {
+    "id": 100,
+    "stage": "Design & Release",
+    "task": "Release acceptance review",
+    "status": "platform-gated",
+    "evidence": []
+  }
+]
