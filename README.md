@@ -1,1 +1,32 @@
-# CryoPg-DriverLab
+<div align="center">
+<img src="assets/icons/kernel.svg" width="96" alt="CryoPG DriverLab">
+<h1>CRYO // DRIVER LAB</h1>
+<p><strong>DEVICE DRIVER ENGINEERING · C / C++ / RUST · SIMULATION FIRST</strong></p>
+<a href="masterclass/de/README.md">🇩🇪 Masterclass</a> · <a href="masterclass/en/README.md">🇬🇧 Masterclass</a> · <a href="apps/driver-studio/index.html">Driver Studio source</a> · <a href="docs/ROADMAP.md">100-phase roadmap</a> · <a href="https://github.com/Pierreg99/CryoPg-DriverLab/actions">CI/CD</a>
+</div>
+
+> Educational foundation. Portable virtual devices, not production hardware drivers. Platform examples have separate acceptance gates.
+
+## Engineering cockpit
+| Domain | Domain | Domain |
+|---|---|---|
+| <img src="assets/icons/kernel.svg" width="32" alt=""> [Kernel](labs/kernel/README.md) | <img src="assets/icons/usb.svg" width="32" alt=""> [USB](labs/usb/README.md) | <img src="assets/icons/pcie.svg" width="32" alt=""> [PCIe](labs/pcie/README.md) |
+| <img src="assets/icons/gpu.svg" width="32" alt=""> [GPU & Display](labs/gpu/README.md) | <img src="assets/icons/storage.svg" width="32" alt=""> [Storage](labs/storage/README.md) | <img src="assets/icons/network.svg" width="32" alt=""> [Networking](labs/network/README.md) |
+| <img src="assets/icons/wireless.svg" width="32" alt=""> [Wireless](labs/wireless/README.md) | <img src="assets/icons/audio.svg" width="32" alt=""> [Audio](labs/audio/README.md) | <img src="assets/icons/hid.svg" width="32" alt=""> [Input & HID](labs/hid/README.md) |
+| <img src="assets/icons/embedded.svg" width="32" alt=""> [Embedded](labs/embedded/README.md) | <img src="assets/icons/android.svg" width="32" alt=""> [Android](labs/android/README.md) | <img src="assets/icons/virtual.svg" width="32" alt=""> [Virtual & Security](labs/virtual/README.md) |
+
+## Quickstart
+```sh
+cmake -S . -B build
+cmake --build build --config Debug
+ctest --test-dir build -C Debug --output-on-failure
+cargo test --manifest-path rust/Cargo.toml
+node tests/studio.test.cjs
+python3 tools/check_repo.py
+```
+
+Run `build/driver-studio --simulate usb` (adjust executable path for multi-config generators). Open `apps/driver-studio/index.html` locally for the offline UI; GitHub does not execute this HTML in the source viewer.
+
+## Evidence & boundaries
+C SDK: 12 bounded virtual profiles; C++ CLI; safe Rust model; browser simulator. Linux: read-only virtual kernel module source. Windows: KMDF source only. Android: AIDL contract only. Embedded: GPIO model. Actual protocol stacks, driver installation, signing, hardware compatibility and release approval are not claimed. See [security](SECURITY.md), [agents](AGENTS.md), and [phase ledger](docs/phases.json). SDK state is single-owner; callers must serialize access. No real hardware I/O.
+
