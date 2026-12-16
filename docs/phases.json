@@ -18,7 +18,7 @@
     "id": 2,
     "stage": "Foundation",
     "task": "Create feature branch",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "README.md",
       "AGENTS.md",
@@ -26,8 +26,12 @@
       "CMakeLists.txt",
       ".gitignore",
       "masterclass/de/README.md",
-      "masterclass/en/README.md"
-    ]
+      "masterclass/en/README.md",
+      "docs/ACCEPTANCE.md",
+      "docs/WAVE-14.md"
+    ],
+    "verified_commit": "4fbec940d5be658f219167663e9538f6d55ba455",
+    "scope": "Observed prior feature branch astra/driverlab-wave-12 and PR #12 exact HEAD before externally merged state; branch workflow only."
   },
   {
     "id": 3,
@@ -466,7 +470,9 @@
       "drivers/windows/read_payload.h",
       "drivers/windows/device_interface.h",
       "drivers/windows/test_read_payload.c",
-      "docs/WAVE-12.md"
+      "docs/WAVE-12.md",
+      "tests/test_driver_boundaries.c",
+      "docs/WAVE-14.md"
     ]
   },
   {
@@ -479,7 +485,9 @@
       "drivers/windows/read_payload.h",
       "drivers/windows/device_interface.h",
       "drivers/windows/test_read_payload.c",
-      "docs/WAVE-12.md"
+      "docs/WAVE-12.md",
+      "tests/test_driver_boundaries.c",
+      "docs/WAVE-14.md"
     ]
   },
   {
@@ -1167,7 +1175,9 @@
       "drivers/windows/read_payload.h",
       "drivers/windows/device_interface.h",
       "drivers/windows/test_read_payload.c",
-      "docs/WAVE-12.md"
+      "docs/WAVE-12.md",
+      "tests/test_driver_boundaries.c",
+      "docs/WAVE-14.md"
     ]
   },
   {

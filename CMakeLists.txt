@@ -46,3 +46,7 @@ add_test(NAME windows_read_payload COMMAND test_windows_read)
 
 # Verify the real portable CLI catalog and all full-capacity roundtrips.
 add_test(NAME studio_cli_catalog COMMAND ${CMAKE_COMMAND} "-DSTUDIO=$<TARGET_FILE:driver-studio>" -P "${CMAKE_CURRENT_SOURCE_DIR}/tests/check_studio_cli.cmake")
+
+add_executable(test_driver_boundaries tests/test_driver_boundaries.c)
+target_link_libraries(test_driver_boundaries PRIVATE cryo_driver)
+add_test(NAME sdk_failure_atomicity COMMAND test_driver_boundaries)
