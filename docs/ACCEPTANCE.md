@@ -141,3 +141,6 @@ PR #7 CI [49721090857](https://github.com/Pierreg99/CryoPG-DriverLab/actions/run
 
 ## Wave 09 regression evidence
 PR #8 CI [49723759239](https://github.com/Pierreg99/CryoPG-DriverLab/actions/runs/49723759239) passed all nine jobs at 3e58fc4c6e704c3a3fdac09e9d692e3d2dfa4016. Native Ubuntu job 153173289553: 18/18 CTests. Sanitizers job 153173289475: 18/18 and 10,000 fuzz runs. QEMU job 153173289545: CRYO_QEMU_PASS. Studio/docs job 153173289537: repository structure, five emulator-gate and four AOSP-preflight tests. All 63 prior scoped acceptances preserved. [Wave 09](WAVE-09.md) records two reproduced evidence-gate defects and their local fixes. No native gate promoted.
+
+## Wave 10 regression evidence
+PR #9 CI [49725636787](https://github.com/Pierreg99/CryoPG-DriverLab/actions/runs/49725636787) passed all nine jobs at 29d93ba3aa8474bc272e4bbb96e652a58844cac8. Ubuntu native job 153179351198 and sanitizer job 153179351148: 18/18 CTests; sanitizer 10,000 fuzz runs. QEMU job 153179351302: CRYO_QEMU_PASS. Studio/docs 153179351035: structure validated and 5 emulator + 4 preflight + 3 artifact tests. All 63 prior scoped acceptances preserved. [Wave 10](WAVE-10.md) records new hash-gate tests and WDK inventory diagnostic. No native gate promoted.

@@ -7,13 +7,19 @@ import sys
 CLIENTS = ("/system/bin/cryopg-virtual-device-smoke", "/vendor/bin/cryopg-virtual-device-smoke")
 
 
-def run_gate(serial, fingerprint, binary=CLIENTS[0], *, runner=subprocess.run):
+def run_gate(serial, fingerprint, binary=CLIENTS[0], *, runner=subprocess.run, expected_hashes=None):
     if not isinstance(serial, str) or not re.fullmatch(r"emulator-[0-9]{1,6}", serial):
         raise ValueError("explicit emulator serial required")
     if not isinstance(fingerprint, str) or not 1 <= len(fingerprint) <= 512 or any(c.isspace() for c in fingerprint):
         raise ValueError("exact expected build fingerprint required")
     if binary not in CLIENTS:
         raise ValueError("unsupported smoke binary")
+
+    paths = (binary, binary.rsplit("/",1)[0]+"/cryopg-virtual-device-lab")
+    if expected_hashes is not None:
+        if not isinstance(expected_hashes,dict) or set(expected_hashes)!={"client","service"} or any(not isinstance(v,str) or not re.fullmatch(r"[0-9a-f]{64}",v) for v in expected_hashes.values()):
+            raise ValueError("exact client and service SHA256 required")
+        expected_hashes = dict(expected_hashes)
 
     def adb(*args):
         result = runner(["adb", "-s", serial, *args], capture_output=True, text=True, timeout=30, check=False)
@@ -34,10 +40,23 @@ def run_gate(serial, fingerprint, binary=CLIENTS[0], *, runner=subprocess.run):
         raise RuntimeError("Android 12 or newer required")
     if adb("shell", "getenforce") != "Enforcing":
         raise RuntimeError("SELinux must be enforcing")
+    def check_hashes():
+        for role, path in zip(("client","service"),paths):
+            line = adb("shell", "sha256sum", path).split()
+            if line != [expected_hashes[role], path]:
+                raise RuntimeError("unexpected "+role+" binary hash")
+
+    if expected_hashes is not None:check_hashes()
     output = adb("shell", binary)
     if "CRYO_BINDER_PASS" not in output.splitlines():
         raise RuntimeError("native smoke marker absent")
-    return {"serial":serial, "fingerprint":fingerprint, "sdk":int(sdk), "marker":"CRYO_BINDER_PASS"}
+    result = {"serial":serial, "fingerprint":fingerprint, "sdk":int(sdk), "marker":"CRYO_BINDER_PASS"}
+    if expected_hashes is not None:
+        check_hashes()
+        if adb("shell", "getprop", "ro.build.fingerprint") != fingerprint or adb("shell", "getenforce") != "Enforcing":
+            raise RuntimeError("target identity or SELinux changed")
+        result["artifact_hashes"] = expected_hashes
+    return result
 
 
 def main(argv=None):
@@ -45,10 +64,13 @@ def main(argv=None):
     parser.add_argument("--serial",required=True)
     parser.add_argument("--fingerprint",required=True)
     parser.add_argument("--binary",choices=CLIENTS,default=CLIENTS[0])
+    parser.add_argument("--client-sha256")
+    parser.add_argument("--service-sha256")
     args=parser.parse_args(argv)
     try:
         import json
-        print(json.dumps(run_gate(args.serial,args.fingerprint,args.binary)))
+        hashes = None if args.client_sha256 is None and args.service_sha256 is None else {"client":args.client_sha256,"service":args.service_sha256}
+        print(json.dumps(run_gate(args.serial,args.fingerprint,args.binary,expected_hashes=hashes)))
         return 0
     except (ValueError,RuntimeError,OSError,subprocess.TimeoutExpired) as exc:
         print(str(exc),file=sys.stderr)
