@@ -30,6 +30,7 @@ jobs:
       - run: python3 -m unittest discover -s drivers/android -p 'test_emulator_gate.py' -v
       - run: bash -n drivers/android/aosp_build_gate.sh
       - run: python3 -m unittest discover -s drivers/android -p 'test_aosp_build_gate.py' -v
+      - run: python3 -m unittest discover -s drivers/android -p 'test_aosp_artifacts.py' -v
   kernel-compile:
     runs-on: ubuntu-latest
     steps:

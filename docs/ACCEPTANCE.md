@@ -138,3 +138,6 @@ All 61 earlier acceptances preserved. [Wave 07](WAVE-07.md) records local new po
 
 ## Wave 08 regression evidence
 PR #7 CI [49721090857](https://github.com/Pierreg99/CryoPG-DriverLab/actions/runs/49721090857) passed all nine jobs at 52a28b0ca2c753fd930aba55404be741588569e3. Ubuntu native job 153164573168: 18/18 CTests including android_read_model. Sanitizers job 153164573101: 18/18 and 10,000 fuzz runs. QEMU job 153164572765: CRYO_QEMU_PASS. Studio/docs job 153164573152: repository structure and five emulator-gate tests. All 63 prior scoped acceptances preserved. [Wave 08](WAVE-08.md) documents new AOSP preflight; no native gate promoted.
+
+## Wave 09 regression evidence
+PR #8 CI [49723759239](https://github.com/Pierreg99/CryoPG-DriverLab/actions/runs/49723759239) passed all nine jobs at 3e58fc4c6e704c3a3fdac09e9d692e3d2dfa4016. Native Ubuntu job 153173289553: 18/18 CTests. Sanitizers job 153173289475: 18/18 and 10,000 fuzz runs. QEMU job 153173289545: CRYO_QEMU_PASS. Studio/docs job 153173289537: repository structure, five emulator-gate and four AOSP-preflight tests. All 63 prior scoped acceptances preserved. [Wave 09](WAVE-09.md) records two reproduced evidence-gate defects and their local fixes. No native gate promoted.

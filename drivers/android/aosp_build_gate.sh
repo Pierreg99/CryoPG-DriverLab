@@ -25,6 +25,8 @@ cd -- "$root"
 set +u
 source build/envsetup.sh
 lunch "$target"
+marker=$(mktemp)
+trap 'rm -f -- "$marker"' EXIT
 m -j2 cryopg-virtual-device-lab cryopg-virtual-device-smoke
 arch=$(get_build_var TARGET_ARCH)
 case "$arch" in
@@ -37,7 +39,9 @@ out=$(realpath -e -- "${ANDROID_PRODUCT_OUT:?missing product output}")
 # No installation or flashing. Verify only the target build outputs.
 for name in cryopg-virtual-device-lab cryopg-virtual-device-smoke; do
   binary="$out/system/bin/$name"
-  [[ -f "$binary" && -s "$binary" ]] || { echo "missing binary: $name" >&2; exit 2; }
+  [[ -f "$binary" && -s "$binary" && ! -L "$binary" && "$binary" -nt "$marker" ]] || { echo "missing, stale or symlinked binary: $name" >&2; exit 2; }
+  resolved=$(realpath -e -- "$binary")
+  [[ "$resolved" == "$out/system/bin/"* ]] || { echo "output escapes product directory: $name" >&2; exit 2; }
   LC_ALL=C readelf -h "$binary" | grep -E "Machine:.*$machine" >/dev/null
   sha256sum -- "$binary"
 done
