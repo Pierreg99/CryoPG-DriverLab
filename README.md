@@ -35,3 +35,9 @@ C SDK: 12 bounded virtual profiles; C++ CLI; safe Rust model; browser simulator.
 [Subsystem models](include/cryo/models.h) · [QEMU guest](simulation/qemu/README.md) · [Windows WDK](drivers/windows/README.md) · [Android Binder](drivers/android/README.md) · [Security review](docs/SECURITY-REVIEW.md) · [Platform guide DE/EN](docs/PLATFORM-EXPANSION.md)
 
 [Acceptance record / Abnahmeprotokoll](docs/ACCEPTANCE.md)
+
+## Wave 12
+[Windows read-path evidence and remaining gates](docs/WAVE-12.md). Portable KMDF/UMDF payload regression; native WDK still required.
+
+## Wave 13
+[Full-capacity CLI catalog and simulation evidence](docs/WAVE-13.md). All twelve virtual profiles roundtrip their full buffer; not real hardware.
