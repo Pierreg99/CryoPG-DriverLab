@@ -43,3 +43,6 @@ add_test(NAME android_read_model COMMAND test_android_read)
 # Pure payload logic shared by the Windows WDF samples; not a WDK compilation.
 add_executable(test_windows_read drivers/windows/test_read_payload.c)
 add_test(NAME windows_read_payload COMMAND test_windows_read)
+
+# Verify the real portable CLI catalog and all full-capacity roundtrips.
+add_test(NAME studio_cli_catalog COMMAND ${CMAKE_COMMAND} "-DSTUDIO=$<TARGET_FILE:driver-studio>" -P "${CMAKE_CURRENT_SOURCE_DIR}/tests/check_studio_cli.cmake")

@@ -919,13 +919,18 @@
     "id": 72,
     "stage": "Studio & Rust",
     "task": "List profiles",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "apps/driver-studio/main.cpp",
       "rust/src/lib.rs",
       "apps/driver-studio/index.html",
-      "tests/studio.test.cjs"
-    ]
+      "tests/studio.test.cjs",
+      "docs/ACCEPTANCE.md",
+      "docs/WAVE-13.md",
+      "tests/check_studio_cli.cmake"
+    ],
+    "verified_commit": "4731d98a17bf8364fafd60f26aeb15e67ba7856c",
+    "scope": "Portable CLI profile list only; all 12 names/capacities/alignments checked against exact original source, unchanged listing after candidate changes."
   },
   {
     "id": 73,

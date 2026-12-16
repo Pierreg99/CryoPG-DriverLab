@@ -1,6 +1,6 @@
 # 100-phase delivery ledger
 
-Verified means scoped evidence at recorded commit, not a claim for subsequent revisions. [Acceptance](ACCEPTANCE.md) · [Wave 07](WAVE-07.md).
+Verified means scoped evidence at recorded commit, not a claim for subsequent revisions. [Acceptance](ACCEPTANCE.md) · [Wave 13](WAVE-13.md).
 
 - 1. Inventory baseline — implemented-unverified
 - 2. Create feature branch — implemented-unverified
@@ -73,7 +73,7 @@ Verified means scoped evidence at recorded commit, not a claim for subsequent re
 - 69. Add performance fixtures — verified (fd5f72a5f455)
 - 70. Benchmark actual devices — platform-gated
 - 71. Implement C++ CLI — verified (620a05d9ec76)
-- 72. List profiles — implemented-unverified
+- 72. List profiles — verified (4731d98a17bf) — Portable CLI profile list only; all 12 names/capacities/alignments checked against exact original source, unchanged listing after candidate changes.
 - 73. Run profile round trip — verified (fd5f72a5f455)
 - 74. Create Rust crate — verified (fd5f72a5f455)
 - 75. Implement safe Rust bounds — verified (fd5f72a5f455)
