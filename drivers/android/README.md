@@ -15,3 +15,6 @@ In a trusted already provisioned AOSP workspace with exact module sources instal
 
 ## Wave 09 artifact integrity
 The build gate rejects stale, empty or symlinked executables and resolved output paths outside the expected product bin directory. It requires fresh outputs newer than the build-start marker. An incremental no-op build therefore does not count as a fresh build receipt; use an independently provisioned clean output environment if needed. No automatic deletion or cleanup of AOSP outputs. Artifact-gate tests use synthetic shell functions and Linux ELF fixtures, not Android executables. They verify the gate, not native compilation, Android ABI compatibility or device behavior. See [Wave 09](../../docs/WAVE-09.md).
+
+## Wave 10: artifact-bound emulator check
+For release evidence supply both `--client-sha256 SHA256` and `--service-sha256 SHA256` from a trusted native build receipt. The gate checks both installed files before and after the smoke client and rechecks fingerprint and enforcing SELinux. The older hashless mode is a diagnostic only, never release acceptance. This is file identity evidence, not proof of the running service's executable identity or cryptographic build provenance. Four new tests use synthetic ADB receipts; no actual emulator run is claimed. See [Wave 10](../../docs/WAVE-10.md).

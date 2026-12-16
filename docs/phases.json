@@ -470,7 +470,9 @@
     "evidence": [
       "drivers/windows/build-wdk.ps1",
       "drivers/windows/README.md",
-      "docs/WAVE-05.md"
+      "docs/WAVE-05.md",
+      "drivers/windows/probe-wdk.ps1",
+      "docs/WAVE-10.md"
     ]
   },
   {
@@ -559,7 +561,9 @@
       "drivers/android/test_aosp_build_gate.py",
       "docs/WAVE-08.md",
       "drivers/android/test_aosp_artifacts.py",
-      "docs/WAVE-09.md"
+      "docs/WAVE-09.md",
+      "drivers/android/test_emulator_hashes.py",
+      "docs/WAVE-10.md"
     ]
   },
   {
@@ -1113,7 +1117,10 @@
     "evidence": [
       "drivers/android/aosp_build_gate.sh",
       "drivers/android/test_aosp_artifacts.py",
-      "docs/WAVE-09.md"
+      "docs/WAVE-09.md",
+      "drivers/android/emulator_gate.py",
+      "drivers/android/test_emulator_hashes.py",
+      "docs/WAVE-10.md"
     ]
   },
   {
@@ -1214,7 +1221,10 @@
     "evidence": [
       "drivers/android/aosp_build_gate.sh",
       "drivers/android/test_aosp_artifacts.py",
-      "docs/WAVE-09.md"
+      "docs/WAVE-09.md",
+      "drivers/android/emulator_gate.py",
+      "drivers/android/test_emulator_hashes.py",
+      "docs/WAVE-10.md"
     ]
   },
   {
