@@ -1,9 +1,9 @@
 # 100-phase delivery ledger
 
-Verified means scoped evidence at recorded commit, not a claim for subsequent revisions. [Acceptance](ACCEPTANCE.md) · [Wave 13](WAVE-13.md).
+Verified means scoped evidence at recorded commit, not a claim for subsequent revisions. [Acceptance](ACCEPTANCE.md) · [Wave 14](WAVE-14.md).
 
 - 1. Inventory baseline — implemented-unverified
-- 2. Create feature branch — implemented-unverified
+- 2. Create feature branch — verified (4fbec940d5be) — Observed prior feature branch astra/driverlab-wave-12 and PR #12 exact HEAD before externally merged state; branch workflow only.
 - 3. Define scope — implemented-unverified
 - 4. Define threat model — implemented-unverified
 - 5. Set source layout — implemented-unverified

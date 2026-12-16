@@ -5,6 +5,22 @@
 DRIVER_INITIALIZE DriverEntry;
 EVT_WDF_DRIVER_DEVICE_ADD CryoDeviceAdd;
 EVT_WDF_IO_QUEUE_IO_READ CryoRead;
+EVT_WDF_IO_QUEUE_IO_WRITE CryoDenyWrite;
+EVT_WDF_IO_QUEUE_IO_DEVICE_CONTROL CryoDenyControl;
+VOID CryoDenyWrite(WDFQUEUE queue,WDFREQUEST request,size_t length)
+{
+    UNREFERENCED_PARAMETER(queue);
+    UNREFERENCED_PARAMETER(length);
+    WdfRequestCompleteWithInformation(request,STATUS_ACCESS_DENIED,0);
+}
+VOID CryoDenyControl(WDFQUEUE queue,WDFREQUEST request,size_t outputLength,size_t inputLength,ULONG code)
+{
+    UNREFERENCED_PARAMETER(queue);
+    UNREFERENCED_PARAMETER(outputLength);
+    UNREFERENCED_PARAMETER(inputLength);
+    UNREFERENCED_PARAMETER(code);
+    WdfRequestCompleteWithInformation(request,STATUS_INVALID_DEVICE_REQUEST,0);
+}
 VOID CryoRead(WDFQUEUE queue,WDFREQUEST request,size_t length)
 {
     static const char message[]=CRYO_KMDF_MESSAGE;
@@ -25,6 +41,8 @@ NTSTATUS CryoDeviceAdd(WDFDRIVER driver,PWDFDEVICE_INIT init)
     if(!NT_SUCCESS(status))return status;
     WDF_IO_QUEUE_CONFIG_INIT_DEFAULT_QUEUE(&queue,WdfIoQueueDispatchSequential);
     queue.EvtIoRead=CryoRead;
+    queue.EvtIoWrite=CryoDenyWrite;
+    queue.EvtIoDeviceControl=CryoDenyControl;
     status=WdfIoQueueCreate(device,&queue,WDF_NO_OBJECT_ATTRIBUTES,WDF_NO_HANDLE);
     if(!NT_SUCCESS(status))return status;
     return WdfDeviceCreateDeviceInterface(device,&GUID_DEVINTERFACE_CRYOLAB,NULL);
