@@ -35,3 +35,7 @@ add_test(NAME subsystem_models COMMAND test_models)
 add_executable(model-bench benchmarks/model_bench.c)
 target_link_libraries(model-bench PRIVATE cryo_driver)
 add_test(NAME virtual_benchmark_smoke COMMAND model-bench)
+
+# Portable Android service logic; does not compile or link Android Binder.
+add_executable(test_android_read drivers/android/test_android_read.cpp)
+add_test(NAME android_read_model COMMAND test_android_read)
