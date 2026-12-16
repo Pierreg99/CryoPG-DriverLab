@@ -31,6 +31,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: node tests/studio.test.cjs
       - run: python3 tools/check_repo.py
+      - run: python3 -m unittest discover -s drivers/windows -p 'test_pe_gate.py' -v
       - run: python3 -m unittest discover -s drivers/android -p 'test_emulator_gate.py' -v
       - run: python3 -m unittest discover -s drivers/android -p 'test_emulator_hashes.py' -v
       - run: bash -n drivers/android/aosp_build_gate.sh
