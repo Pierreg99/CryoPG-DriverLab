@@ -9,3 +9,6 @@ On an explicitly provisioned emulator, run `python3 drivers/android/emulator_gat
 
 ## Wave 07: shared bounds model
 The Binder service now calls `read_model.h`, a pure C++17 model. The same model is tested by CMake (`ctest --test-dir build -R android_read_model --output-on-failure`). Portable model verification does not establish Binder, Soong, AOSP or emulator execution. See [Wave 07](../../docs/WAVE-07.md).
+
+## Wave 08 native build gate
+In a trusted already provisioned AOSP workspace with exact module sources installed, run `bash drivers/android/aosp_build_gate.sh --check-only AOSP_ROOT LUNCH_TARGET MODULE_RELATIVE_DIR`. This checks source equality without sourcing envsetup. After separately authorizing the native build and confirming provisioned resources, use `--build` instead: source envsetup, lunch, m -j2, check both ELF machine types and SHA-256. No download, image creation, signing, install or flashing is requested by the script. It does not sandbox AOSP's build scripts; only use trusted offline-provisioned trees. The output marker is not a device acceptance. `python3 -m unittest discover -s drivers/android -p 'test_aosp_build_gate.py' -v` tests preflight only.

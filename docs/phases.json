@@ -513,7 +513,10 @@
       "drivers/android/service.cpp",
       "drivers/android/read_model.h",
       "drivers/android/test_android_read.cpp",
-      "docs/WAVE-07.md"
+      "docs/WAVE-07.md",
+      "drivers/android/aosp_build_gate.sh",
+      "drivers/android/test_aosp_build_gate.py",
+      "docs/WAVE-08.md"
     ]
   },
   {
@@ -522,7 +525,10 @@
     "task": "Configure Soong",
     "status": "implemented-unverified",
     "evidence": [
-      "drivers/android/Android.bp"
+      "drivers/android/Android.bp",
+      "drivers/android/aosp_build_gate.sh",
+      "drivers/android/test_aosp_build_gate.py",
+      "docs/WAVE-08.md"
     ]
   },
   {
@@ -544,7 +550,10 @@
       "docs/WAVE-05.md",
       "drivers/android/emulator_gate.py",
       "drivers/android/test_emulator_gate.py",
-      "docs/WAVE-06.md"
+      "docs/WAVE-06.md",
+      "drivers/android/aosp_build_gate.sh",
+      "drivers/android/test_aosp_build_gate.py",
+      "docs/WAVE-08.md"
     ]
   },
   {
