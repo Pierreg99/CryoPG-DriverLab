@@ -472,7 +472,10 @@
       "drivers/windows/README.md",
       "docs/WAVE-05.md",
       "drivers/windows/probe-wdk.ps1",
-      "docs/WAVE-10.md"
+      "docs/WAVE-10.md",
+      "drivers/windows/pe_gate.py",
+      "drivers/windows/test_pe_gate.py",
+      "docs/WAVE-11.md"
     ]
   },
   {
@@ -480,7 +483,11 @@
     "stage": "Windows",
     "task": "Verify signed VM install",
     "status": "platform-gated",
-    "evidence": []
+    "evidence": [
+      "drivers/windows/pe_gate.py",
+      "drivers/windows/test_pe_gate.py",
+      "docs/WAVE-11.md"
+    ]
   },
   {
     "id": 41,
@@ -1120,7 +1127,10 @@
       "docs/WAVE-09.md",
       "drivers/android/emulator_gate.py",
       "drivers/android/test_emulator_hashes.py",
-      "docs/WAVE-10.md"
+      "docs/WAVE-10.md",
+      "drivers/windows/pe_gate.py",
+      "drivers/windows/test_pe_gate.py",
+      "docs/WAVE-11.md"
     ]
   },
   {
@@ -1211,7 +1221,11 @@
     "stage": "Design & Release",
     "task": "Sign driver packages",
     "status": "platform-gated",
-    "evidence": []
+    "evidence": [
+      "drivers/windows/pe_gate.py",
+      "drivers/windows/test_pe_gate.py",
+      "docs/WAVE-11.md"
+    ]
   },
   {
     "id": 99,
@@ -1224,7 +1238,10 @@
       "docs/WAVE-09.md",
       "drivers/android/emulator_gate.py",
       "drivers/android/test_emulator_hashes.py",
-      "docs/WAVE-10.md"
+      "docs/WAVE-10.md",
+      "drivers/windows/pe_gate.py",
+      "drivers/windows/test_pe_gate.py",
+      "docs/WAVE-11.md"
     ]
   },
   {
