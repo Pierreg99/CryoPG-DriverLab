@@ -15,3 +15,10 @@ cc_binary {
     shared_libs: ["libbinder_ndk", "cryopg-virtual-device-ndk"],
     cflags: ["-Wall", "-Wextra"],
 }
+
+cc_binary {
+    name: "cryopg-virtual-device-smoke",
+    srcs: ["client_smoke.cpp"],
+    shared_libs: ["libbinder_ndk", "cryopg-virtual-device-ndk"],
+    cflags: ["-Wall", "-Wextra"],
+}

@@ -107,3 +107,7 @@ DE: Freigabe zurückgestellt. Die Windows- und Android-Referenzen benötigen nat
 - 99: Complete platform evidence — BLOCKED / NOT_RUN.
 - 100: Release acceptance review — BLOCKED / NOT_RUN.
 Windows WDK and Android AOSP targets require provisioned compatible environments; actual device tests need named physical boards. No signing key or authorized release. New documentation revision must pass its own CI. Release decision HOLD.
+
+
+## Wave 05
+PR #4 CI 49718771827: all nine jobs succeeded at the PR head. Native WDK and Android gates extended; no new native execution claimed. See [Wave 05](WAVE-05.md).
