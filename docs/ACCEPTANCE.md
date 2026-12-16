@@ -135,3 +135,6 @@ At PR #6 head 6d2eb98ab5a7bcc6aa6b853b415cdf06cb118ace, [run 49720483844](https:
 - Phase 77: successful headless browser job 153162586078; existing fixture exercises start, I/O, fault, reset
 - Phase 78: browser fixture label, 12 options, aria-live and focus checks; not full WCAG audit
 All 61 earlier acceptances preserved. [Wave 07](WAVE-07.md) records local new portable C++ test evidence; native gates remain open.
+
+## Wave 08 regression evidence
+PR #7 CI [49721090857](https://github.com/Pierreg99/CryoPG-DriverLab/actions/runs/49721090857) passed all nine jobs at 52a28b0ca2c753fd930aba55404be741588569e3. Ubuntu native job 153164573168: 18/18 CTests including android_read_model. Sanitizers job 153164573101: 18/18 and 10,000 fuzz runs. QEMU job 153164572765: CRYO_QEMU_PASS. Studio/docs job 153164573152: repository structure and five emulator-gate tests. All 63 prior scoped acceptances preserved. [Wave 08](WAVE-08.md) documents new AOSP preflight; no native gate promoted.

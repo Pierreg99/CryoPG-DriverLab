@@ -28,6 +28,8 @@ jobs:
       - run: node tests/studio.test.cjs
       - run: python3 tools/check_repo.py
       - run: python3 -m unittest discover -s drivers/android -p 'test_emulator_gate.py' -v
+      - run: bash -n drivers/android/aosp_build_gate.sh
+      - run: python3 -m unittest discover -s drivers/android -p 'test_aosp_build_gate.py' -v
   kernel-compile:
     runs-on: ubuntu-latest
     steps:
