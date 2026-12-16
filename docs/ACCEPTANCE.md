@@ -111,3 +111,21 @@ Windows WDK and Android AOSP targets require provisioned compatible environments
 
 ## Wave 05
 PR #4 CI 49718771827: all nine jobs succeeded at the PR head. Native WDK and Android gates extended; no new native execution claimed. See [Wave 05](WAVE-05.md).
+
+## Wave 06: additional scoped acceptance
+PR #5 [run 49719409461](https://github.com/Pierreg99/CryoPG-DriverLab/actions/runs/49719409461) succeeded 9/9 at 620a05d9ec76cb0af69dd6a1b7091af9fdeecb3b. [Native Ubuntu job](https://github.com/Pierreg99/CryoPG-DriverLab/actions/runs/49719409461/job/153159027725) logs: 17/17 CTests passed, including named studio profiles. [QEMU](https://github.com/Pierreg99/CryoPG-DriverLab/actions/runs/49719409461/job/153159027748): CRYO_QEMU_PASS. [Sanitizers](https://github.com/Pierreg99/CryoPG-DriverLab/actions/runs/49719409461/job/153159027712): 17 CTests and 10,000 fuzz runs. [Structure](https://github.com/Pierreg99/CryoPG-DriverLab/actions/runs/49719409461/job/153159027759): validated 100 phases, 12 labs, 12 agents and 12 SVGs.
+- Phase 6: CMake configure, build and 17 CTests (portable or structure scope; not a native driver).
+- Phase 12: SDK state transition checks in tests/test_driver.c (portable or structure scope; not a native driver).
+- Phase 13: SDK status assertions: INVALID, STATE, RANGE, IO, OK (portable or structure scope; not a native driver).
+- Phase 51: studio_usb + SDK profile roundtrip (portable or structure scope; not a native driver).
+- Phase 52: studio_pcie + SDK profile roundtrip (portable or structure scope; not a native driver).
+- Phase 53: studio_hid + SDK profile roundtrip (portable or structure scope; not a native driver).
+- Phase 54: studio_wireless + SDK profile roundtrip (portable or structure scope; not a native driver).
+- Phase 61: studio_gpu + SDK profile roundtrip (portable or structure scope; not a native driver).
+- Phase 62: studio_storage + SDK profile roundtrip (portable or structure scope; not a native driver).
+- Phase 63: studio_network + SDK profile roundtrip (portable or structure scope; not a native driver).
+- Phase 64: studio_audio + SDK profile roundtrip (portable or structure scope; not a native driver).
+- Phase 71: 12 C++ CLI simulation tests and reject_unknown (portable or structure scope; not a native driver).
+- Phase 91: 12 SVG files parsed by repository validator (portable or structure scope; not a native driver).
+- Phase 94: 100 consecutive phase IDs checked by repository validator (portable or structure scope; not a native driver).
+The 47 previous scoped acceptances are preserved. [Wave 06](WAVE-06.md) records new gates. No WDK, AOSP or physical hardware acceptance claimed.
