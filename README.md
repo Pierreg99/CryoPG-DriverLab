@@ -41,3 +41,6 @@ C SDK: 12 bounded virtual profiles; C++ CLI; safe Rust model; browser simulator.
 
 ## Wave 13
 [Full-capacity CLI catalog and simulation evidence](docs/WAVE-13.md). All twelve virtual profiles roundtrip their full buffer; not real hardware.
+
+## Wave 15
+[Bidirectional GPIO simulation and platform evidence](docs/WAVE-15.md).

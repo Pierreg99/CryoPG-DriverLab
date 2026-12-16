@@ -1,6 +1,6 @@
 # 100-phase delivery ledger
 
-Verified means scoped evidence at recorded commit, not a claim for subsequent revisions. [Acceptance](ACCEPTANCE.md) · [Wave 14](WAVE-14.md).
+Verified means scoped evidence at recorded commit, not a claim for subsequent revisions. [Acceptance](ACCEPTANCE.md) · [Wave 15](WAVE-15.md).
 
 - 1. Inventory baseline — implemented-unverified
 - 2. Create feature branch — verified (4fbec940d5be) — Observed prior feature branch astra/driverlab-wave-12 and PR #12 exact HEAD before externally merged state; branch workflow only.
@@ -51,7 +51,7 @@ Verified means scoped evidence at recorded commit, not a claim for subsequent re
 - 47. Implement GPIO model — verified (fd5f72a5f455)
 - 48. Test GPIO bounds — verified (fd5f72a5f455)
 - 49. Implement I2C/SPI/UART model — verified (fd5f72a5f455)
-- 50. Validate MCU board — platform-gated
+- 50. Validate MCU board — platform-gated — Expanded portable GPIO simulation tested; actual MCU board validation NOT_RUN.
 - 51. Create USB profile — verified (620a05d9ec76)
 - 52. Create PCIe profile — verified (620a05d9ec76)
 - 53. Create HID profile — verified (620a05d9ec76)
