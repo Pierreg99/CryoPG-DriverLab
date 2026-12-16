@@ -461,7 +461,11 @@
     "stage": "Windows",
     "task": "Compile WDK project",
     "status": "platform-gated",
-    "evidence": []
+    "evidence": [
+      "drivers/windows/build-wdk.ps1",
+      "drivers/windows/README.md",
+      "docs/WAVE-05.md"
+    ]
   },
   {
     "id": 40,
@@ -524,7 +528,12 @@
     "stage": "Android & Embedded",
     "task": "Test on emulator",
     "status": "platform-gated",
-    "evidence": []
+    "evidence": [
+      "drivers/android/client_smoke.cpp",
+      "drivers/android/Android.bp",
+      "drivers/android/README.md",
+      "docs/WAVE-05.md"
+    ]
   },
   {
     "id": 47,
