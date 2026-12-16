@@ -1,6 +1,6 @@
 # 100-phase delivery ledger
 
-Verified means scoped evidence at recorded commit, not a claim for subsequent revisions. [Acceptance](ACCEPTANCE.md) · [Wave 06](WAVE-06.md).
+Verified means scoped evidence at recorded commit, not a claim for subsequent revisions. [Acceptance](ACCEPTANCE.md) · [Wave 07](WAVE-07.md).
 
 - 1. Inventory baseline — implemented-unverified
 - 2. Create feature branch — implemented-unverified
@@ -78,8 +78,8 @@ Verified means scoped evidence at recorded commit, not a claim for subsequent re
 - 74. Create Rust crate — verified (fd5f72a5f455)
 - 75. Implement safe Rust bounds — verified (fd5f72a5f455)
 - 76. Add Rust recovery — verified (fd5f72a5f455)
-- 77. Create browser studio — implemented-unverified
-- 78. Add accessible UI — implemented-unverified
+- 77. Create browser studio — verified (6d2eb98ab5a7)
+- 78. Add accessible UI — verified (6d2eb98ab5a7)
 - 79. Add browser model tests — verified (fd5f72a5f455)
 - 80. Add real browser accessibility test — verified (fd5f72a5f455)
 - 81. Test all profiles — verified (fd5f72a5f455)

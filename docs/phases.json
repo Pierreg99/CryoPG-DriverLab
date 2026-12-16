@@ -510,7 +510,10 @@
     "task": "Implement Android service",
     "status": "implemented-unverified",
     "evidence": [
-      "drivers/android/service.cpp"
+      "drivers/android/service.cpp",
+      "drivers/android/read_model.h",
+      "drivers/android/test_android_read.cpp",
+      "docs/WAVE-07.md"
     ]
   },
   {
@@ -930,25 +933,29 @@
     "id": 77,
     "stage": "Studio & Rust",
     "task": "Create browser studio",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "apps/driver-studio/main.cpp",
       "rust/src/lib.rs",
       "apps/driver-studio/index.html",
-      "tests/studio.test.cjs"
-    ]
+      "tests/studio.test.cjs",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "6d2eb98ab5a7bcc6aa6b853b415cdf06cb118ace"
   },
   {
     "id": 78,
     "stage": "Studio & Rust",
     "task": "Add accessible UI",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "apps/driver-studio/main.cpp",
       "rust/src/lib.rs",
       "apps/driver-studio/index.html",
-      "tests/studio.test.cjs"
-    ]
+      "tests/studio.test.cjs",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "6d2eb98ab5a7bcc6aa6b853b415cdf06cb118ace"
   },
   {
     "id": 79,

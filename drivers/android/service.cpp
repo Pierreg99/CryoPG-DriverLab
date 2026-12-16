@@ -1,18 +1,18 @@
 #include <aidl/dev/cryopg/driverlab/BnVirtualDevice.h>
 #include <android/binder_manager.h>
 #include <android/binder_process.h>
+#include "read_model.h"
 #include <cstdint>
 #include <vector>
 using aidl::dev::cryopg::driverlab::BnVirtualDevice;
 class LabDevice final : public BnVirtualDevice {
  public:
     ndk::ScopedAStatus getCapacity(int32_t* out) override {
-        *out=256;return ndk::ScopedAStatus::ok();
+        *out=cryo_android::capacity;return ndk::ScopedAStatus::ok();
     }
     ndk::ScopedAStatus read(int32_t offset,int32_t length,std::vector<uint8_t>*out) override {
-        if(offset<0||length<0||offset>256||length>256-offset)
+        if(!out || !cryo_android::read(offset,length,*out))
             return ndk::ScopedAStatus::fromExceptionCode(EX_ILLEGAL_ARGUMENT);
-        out->assign(static_cast<size_t>(length),0);
         return ndk::ScopedAStatus::ok();
     }
 };

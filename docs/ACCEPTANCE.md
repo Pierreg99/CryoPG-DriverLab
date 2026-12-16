@@ -129,3 +129,9 @@ PR #5 [run 49719409461](https://github.com/Pierreg99/CryoPG-DriverLab/actions/ru
 - Phase 91: 12 SVG files parsed by repository validator (portable or structure scope; not a native driver).
 - Phase 94: 100 consecutive phase IDs checked by repository validator (portable or structure scope; not a native driver).
 The 47 previous scoped acceptances are preserved. [Wave 06](WAVE-06.md) records new gates. No WDK, AOSP or physical hardware acceptance claimed.
+
+## Wave 07 additional scoped acceptance
+At PR #6 head 6d2eb98ab5a7bcc6aa6b853b415cdf06cb118ace, [run 49720483844](https://github.com/Pierreg99/CryoPG-DriverLab/actions/runs/49720483844) browser job succeeded and [studio-and-docs](https://github.com/Pierreg99/CryoPG-DriverLab/actions/runs/49720483844/job/153162586618) logs confirmed all five mock ADB gate tests passed. At initial review five jobs succeeded, four queued/running. Do not equate this snapshot with complete CI. 
+- Phase 77: successful headless browser job 153162586078; existing fixture exercises start, I/O, fault, reset
+- Phase 78: browser fixture label, 12 options, aria-live and focus checks; not full WCAG audit
+All 61 earlier acceptances preserved. [Wave 07](WAVE-07.md) records local new portable C++ test evidence; native gates remain open.
