@@ -6,3 +6,6 @@ NDK byte arrays use uint8_t on Android 12 and newer (https://source.android.com/
 
 ## Wave 06 acceptance gate
 On an explicitly provisioned emulator, run `python3 drivers/android/emulator_gate.py --serial emulator-5554 --fingerprint EXPECTED_BUILD_FINGERPRINT`. The gate requires Android 12+, boot completed, exact fingerprint, Enforcing SELinux and a successful installed smoke client. No install or policy change. The gate's five host-side tests use synthetic ADB receipts; they are not emulator execution. Run `python3 -m unittest discover -s drivers/android -p 'test_emulator_gate.py' -v`.
+
+## Wave 07: shared bounds model
+The Binder service now calls `read_model.h`, a pure C++17 model. The same model is tested by CMake (`ctest --test-dir build -R android_read_model --output-on-failure`). Portable model verification does not establish Binder, Soong, AOSP or emulator execution. See [Wave 07](../../docs/WAVE-07.md).

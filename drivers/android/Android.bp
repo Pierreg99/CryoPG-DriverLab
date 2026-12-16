@@ -12,6 +12,7 @@ aidl_interface {
 cc_binary {
     name: "cryopg-virtual-device-lab",
     srcs: ["service.cpp"],
+    cpp_std: "c++17",
     shared_libs: ["libbinder_ndk", "cryopg-virtual-device-ndk"],
     cflags: ["-Wall", "-Wextra"],
 }
