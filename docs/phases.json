@@ -153,11 +153,13 @@
     "id": 11,
     "stage": "SDK",
     "task": "Define C ABI",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "include/cryo/driver.h",
-      "src/driver.c"
-    ]
+      "src/driver.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 12,
@@ -183,115 +185,137 @@
     "id": 14,
     "stage": "SDK",
     "task": "Define profile registry",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "include/cryo/driver.h",
-      "src/driver.c"
-    ]
+      "src/driver.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 15,
     "stage": "SDK",
     "task": "Implement initialization",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "include/cryo/driver.h",
-      "src/driver.c"
-    ]
+      "src/driver.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 16,
     "stage": "SDK",
     "task": "Implement start/stop",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "include/cryo/driver.h",
-      "src/driver.c"
-    ]
+      "src/driver.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 17,
     "stage": "SDK",
     "task": "Implement bounded read",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "include/cryo/driver.h",
-      "src/driver.c"
-    ]
+      "src/driver.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 18,
     "stage": "SDK",
     "task": "Implement bounded write",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "include/cryo/driver.h",
-      "src/driver.c"
-    ]
+      "src/driver.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 19,
     "stage": "SDK",
     "task": "Implement fault transition",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "include/cryo/driver.h",
-      "src/driver.c"
-    ]
+      "src/driver.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 20,
     "stage": "SDK",
     "task": "Implement reset",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "include/cryo/driver.h",
-      "src/driver.c"
-    ]
+      "src/driver.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 21,
     "stage": "Linux",
     "task": "Define miscdevice scope",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "drivers/linux/cryolab.c",
       "drivers/linux/Makefile",
-      "drivers/linux/README.md"
-    ]
+      "drivers/linux/README.md",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 22,
     "stage": "Linux",
     "task": "Implement read callback",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "drivers/linux/cryolab.c",
       "drivers/linux/Makefile",
-      "drivers/linux/README.md"
-    ]
+      "drivers/linux/README.md",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 23,
     "stage": "Linux",
     "task": "Implement module lifecycle",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "drivers/linux/cryolab.c",
       "drivers/linux/Makefile",
-      "drivers/linux/README.md"
-    ]
+      "drivers/linux/README.md",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 24,
     "stage": "Linux",
     "task": "Create Kbuild",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "drivers/linux/cryolab.c",
       "drivers/linux/Makefile",
-      "drivers/linux/README.md"
-    ]
+      "drivers/linux/README.md",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 25,
@@ -313,7 +337,7 @@
       "docs/ACCEPTANCE.md",
       ".github/workflows/ci.yml"
     ],
-    "verified_commit": "38562cb47f37cd71497a338ce72e97e87dada115"
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 27,
@@ -324,28 +348,37 @@
       "docs/ACCEPTANCE.md",
       ".github/workflows/ci.yml"
     ],
-    "verified_commit": "38562cb47f37cd71497a338ce72e97e87dada115"
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 28,
     "stage": "Linux",
     "task": "Boot snapshot VM",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "verified",
+    "evidence": [
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 29,
     "stage": "Linux",
     "task": "Test read in VM",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "verified",
+    "evidence": [
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 30,
     "stage": "Linux",
     "task": "Test unload and rollback",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "verified",
+    "evidence": [
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 31,
@@ -497,35 +530,41 @@
     "id": 47,
     "stage": "Android & Embedded",
     "task": "Implement GPIO model",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "drivers/android/aidl/dev/cryopg/driverlab/IVirtualDevice.aidl",
       "drivers/android/README.md",
       "drivers/embedded/gpio_sim.h",
-      "tests/test_gpio.c"
-    ]
+      "tests/test_gpio.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 48,
     "stage": "Android & Embedded",
     "task": "Test GPIO bounds",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "drivers/android/aidl/dev/cryopg/driverlab/IVirtualDevice.aidl",
       "drivers/android/README.md",
       "drivers/embedded/gpio_sim.h",
-      "tests/test_gpio.c"
-    ]
+      "tests/test_gpio.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 49,
     "stage": "Android & Embedded",
     "task": "Implement I2C/SPI/UART model",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "src/models.c",
-      "tests/test_models.c"
-    ]
+      "tests/test_models.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 50,
@@ -590,51 +629,61 @@
     "id": 55,
     "stage": "Hardware buses",
     "task": "Add USB descriptors",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "src/models.c",
-      "tests/test_models.c"
-    ]
+      "tests/test_models.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 56,
     "stage": "Hardware buses",
     "task": "Implement PCIe BAR model",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "src/models.c",
-      "tests/test_models.c"
-    ]
+      "tests/test_models.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 57,
     "stage": "Hardware buses",
     "task": "Add HID report parser",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "src/models.c",
-      "tests/test_models.c"
-    ]
+      "tests/test_models.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 58,
     "stage": "Hardware buses",
     "task": "Implement bus timing",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "src/models.c",
-      "tests/test_models.c"
-    ]
+      "tests/test_models.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 59,
     "stage": "Hardware buses",
     "task": "Fuzz parsers",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "tests/fuzz_usb.c",
-      ".github/workflows/ci.yml"
-    ]
+      ".github/workflows/ci.yml",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 60,
@@ -699,50 +748,60 @@
     "id": 65,
     "stage": "Subsystems",
     "task": "Add framebuffer model",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "src/models.c",
-      "tests/test_models.c"
-    ]
+      "tests/test_models.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 66,
     "stage": "Subsystems",
     "task": "Add block queue",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "src/models.c",
-      "tests/test_models.c"
-    ]
+      "tests/test_models.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 67,
     "stage": "Subsystems",
     "task": "Add packet queue",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "src/models.c",
-      "tests/test_models.c"
-    ]
+      "tests/test_models.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 68,
     "stage": "Subsystems",
     "task": "Add PCM ring",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "src/models.c",
-      "tests/test_models.c"
-    ]
+      "tests/test_models.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 69,
     "stage": "Subsystems",
     "task": "Add performance fixtures",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
-      "benchmarks/model_bench.c"
-    ]
+      "benchmarks/model_bench.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 70,
@@ -779,49 +838,57 @@
     "id": 73,
     "stage": "Studio & Rust",
     "task": "Run profile round trip",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "apps/driver-studio/main.cpp",
       "rust/src/lib.rs",
       "apps/driver-studio/index.html",
-      "tests/studio.test.cjs"
-    ]
+      "tests/studio.test.cjs",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 74,
     "stage": "Studio & Rust",
     "task": "Create Rust crate",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "apps/driver-studio/main.cpp",
       "rust/src/lib.rs",
       "apps/driver-studio/index.html",
-      "tests/studio.test.cjs"
-    ]
+      "tests/studio.test.cjs",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 75,
     "stage": "Studio & Rust",
     "task": "Implement safe Rust bounds",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "apps/driver-studio/main.cpp",
       "rust/src/lib.rs",
       "apps/driver-studio/index.html",
-      "tests/studio.test.cjs"
-    ]
+      "tests/studio.test.cjs",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 76,
     "stage": "Studio & Rust",
     "task": "Add Rust recovery",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "apps/driver-studio/main.cpp",
       "rust/src/lib.rs",
       "apps/driver-studio/index.html",
-      "tests/studio.test.cjs"
-    ]
+      "tests/studio.test.cjs",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 77,
@@ -851,112 +918,134 @@
     "id": 79,
     "stage": "Studio & Rust",
     "task": "Add browser model tests",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "apps/driver-studio/main.cpp",
       "rust/src/lib.rs",
       "apps/driver-studio/index.html",
-      "tests/studio.test.cjs"
-    ]
+      "tests/studio.test.cjs",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 80,
     "stage": "Studio & Rust",
     "task": "Add real browser accessibility test",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "tests/browser.html",
-      ".github/workflows/ci.yml"
-    ]
+      ".github/workflows/ci.yml",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 81,
     "stage": "Security & QA",
     "task": "Test all profiles",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "tests/test_driver.c",
-      ".github/workflows/ci.yml"
-    ]
+      ".github/workflows/ci.yml",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 82,
     "stage": "Security & QA",
     "task": "Test overflow",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "tests/test_driver.c",
-      ".github/workflows/ci.yml"
-    ]
+      ".github/workflows/ci.yml",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 83,
     "stage": "Security & QA",
     "task": "Test alignment",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "tests/test_driver.c",
-      ".github/workflows/ci.yml"
-    ]
+      ".github/workflows/ci.yml",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 84,
     "stage": "Security & QA",
     "task": "Test invalid states",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "tests/test_driver.c",
-      ".github/workflows/ci.yml"
-    ]
+      ".github/workflows/ci.yml",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 85,
     "stage": "Security & QA",
     "task": "Test fault recovery",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "tests/test_driver.c",
-      ".github/workflows/ci.yml"
-    ]
+      ".github/workflows/ci.yml",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 86,
     "stage": "Security & QA",
     "task": "Add native CI matrix",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "tests/test_driver.c",
-      ".github/workflows/ci.yml"
-    ]
+      ".github/workflows/ci.yml",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 87,
     "stage": "Security & QA",
     "task": "Add Rust CI",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "tests/test_driver.c",
-      ".github/workflows/ci.yml"
-    ]
+      ".github/workflows/ci.yml",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 88,
     "stage": "Security & QA",
     "task": "Add kernel build job",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "tests/test_driver.c",
-      ".github/workflows/ci.yml"
-    ]
+      ".github/workflows/ci.yml",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 89,
     "stage": "Security & QA",
     "task": "Add sanitizer CI",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
-      ".github/workflows/ci.yml"
-    ]
+      ".github/workflows/ci.yml",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 90,
@@ -1017,20 +1106,25 @@
     "id": 95,
     "stage": "Design & Release",
     "task": "Add structure validator",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "README.md",
       "docs/phases.json",
       "tools/check_repo.py",
-      "assets/icons/kernel.svg"
-    ]
+      "assets/icons/kernel.svg",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 96,
     "stage": "Design & Release",
     "task": "Verify CI at commit",
-    "status": "platform-gated",
-    "evidence": []
+    "status": "verified",
+    "evidence": [
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "fd5f72a5f455725aa39ecafdb4cd879542f949ac"
   },
   {
     "id": 97,
