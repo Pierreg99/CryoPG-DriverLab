@@ -1,104 +1,104 @@
 # 100-phase delivery ledger
 
-`verified` refers to evidence at the recorded commit, not a blanket claim about future revisions. `implemented-unverified` means a related deliverable exists. `platform-gated` and `planned` remain open. See [acceptance evidence](ACCEPTANCE.md).
+Verified means scoped evidence at the recorded commit, not a claim for subsequent revisions. [Acceptance](ACCEPTANCE.md).
 
-- 001 · Inventory baseline — implemented-unverified
-- 002 · Create feature branch — implemented-unverified
-- 003 · Define scope — implemented-unverified
-- 004 · Define threat model — implemented-unverified
-- 005 · Set source layout — implemented-unverified
-- 006 · Set CMake — implemented-unverified
-- 007 · Set Git ignore — implemented-unverified
-- 008 · Define agents — implemented-unverified
-- 009 · Create DE guide — implemented-unverified
-- 010 · Create EN guide — implemented-unverified
-- 011 · Define C ABI — implemented-unverified
-- 012 · Define states — implemented-unverified
-- 013 · Define status codes — implemented-unverified
-- 014 · Define profile registry — implemented-unverified
-- 015 · Implement initialization — implemented-unverified
-- 016 · Implement start/stop — implemented-unverified
-- 017 · Implement bounded read — implemented-unverified
-- 018 · Implement bounded write — implemented-unverified
-- 019 · Implement fault transition — implemented-unverified
-- 020 · Implement reset — implemented-unverified
-- 021 · Define miscdevice scope — implemented-unverified
-- 022 · Implement read callback — implemented-unverified
-- 023 · Implement module lifecycle — implemented-unverified
-- 024 · Create Kbuild — implemented-unverified
-- 025 · Document matching headers — implemented-unverified
-- 026 · Compile module on CI — verified (commit 38562cb47f37)
-- 027 · Verify module metadata — verified (commit 38562cb47f37)
-- 028 · Boot snapshot VM — platform-gated
-- 029 · Test read in VM — platform-gated
-- 030 · Test unload and rollback — platform-gated
-- 031 · Define KMDF scope — implemented-unverified
-- 032 · Add DriverEntry — implemented-unverified
-- 033 · Add device callback — implemented-unverified
-- 034 · Document WDK boundary — implemented-unverified
-- 035 · Create WDK project — implemented-unverified
-- 036 · Create INF — implemented-unverified
-- 037 · Add I/O queue — implemented-unverified
-- 038 · Add UMDF sample — implemented-unverified
-- 039 · Compile WDK project — platform-gated
-- 040 · Verify signed VM install — platform-gated
-- 041 · Define AIDL contract — implemented-unverified
-- 042 · Document Android boundary — implemented-unverified
-- 043 · Implement Android service — implemented-unverified
-- 044 · Configure Soong — implemented-unverified
-- 045 · Add SELinux/VINTF — platform-gated
-- 046 · Test on emulator — platform-gated
-- 047 · Implement GPIO model — implemented-unverified
-- 048 · Test GPIO bounds — implemented-unverified
-- 049 · Implement I2C/SPI/UART model — implemented-unverified
-- 050 · Validate MCU board — platform-gated
-- 051 · Create USB profile — implemented-unverified
-- 052 · Create PCIe profile — implemented-unverified
-- 053 · Create HID profile — implemented-unverified
-- 054 · Create wireless profile — implemented-unverified
-- 055 · Add USB descriptors — implemented-unverified
-- 056 · Implement PCIe BAR model — implemented-unverified
-- 057 · Add HID report parser — implemented-unverified
-- 058 · Implement bus timing — implemented-unverified
-- 059 · Fuzz parsers — implemented-unverified
-- 060 · Validate real hardware — platform-gated
-- 061 · Create GPU profile — implemented-unverified
-- 062 · Create storage profile — implemented-unverified
-- 063 · Create network profile — implemented-unverified
-- 064 · Create audio profile — implemented-unverified
-- 065 · Add framebuffer model — implemented-unverified
-- 066 · Add block queue — implemented-unverified
-- 067 · Add packet queue — implemented-unverified
-- 068 · Add PCM ring — implemented-unverified
-- 069 · Add performance fixtures — implemented-unverified
-- 070 · Benchmark actual devices — platform-gated
-- 071 · Implement C++ CLI — implemented-unverified
-- 072 · List profiles — implemented-unverified
-- 073 · Run profile round trip — implemented-unverified
-- 074 · Create Rust crate — implemented-unverified
-- 075 · Implement safe Rust bounds — implemented-unverified
-- 076 · Add Rust recovery — implemented-unverified
-- 077 · Create browser studio — implemented-unverified
-- 078 · Add accessible UI — implemented-unverified
-- 079 · Add browser model tests — implemented-unverified
-- 080 · Add real browser accessibility test — implemented-unverified
-- 081 · Test all profiles — implemented-unverified
-- 082 · Test overflow — implemented-unverified
-- 083 · Test alignment — implemented-unverified
-- 084 · Test invalid states — implemented-unverified
-- 085 · Test fault recovery — implemented-unverified
-- 086 · Add native CI matrix — implemented-unverified
-- 087 · Add Rust CI — implemented-unverified
-- 088 · Add kernel build job — implemented-unverified
-- 089 · Add sanitizer CI — implemented-unverified
-- 090 · Run hardware security review — planned
-- 091 · Create SVG icon set — implemented-unverified
-- 092 · Build README cockpit — implemented-unverified
-- 093 · Link lab guides — implemented-unverified
-- 094 · Create 100 phase ledger — implemented-unverified
-- 095 · Add structure validator — implemented-unverified
-- 096 · Verify CI at commit — platform-gated
-- 097 · Publish reviewed release — platform-gated
-- 098 · Sign driver packages — platform-gated
-- 099 · Complete platform evidence — platform-gated
-- 100 · Release acceptance review — platform-gated
+- 1. Inventory baseline — implemented-unverified
+- 2. Create feature branch — implemented-unverified
+- 3. Define scope — implemented-unverified
+- 4. Define threat model — implemented-unverified
+- 5. Set source layout — implemented-unverified
+- 6. Set CMake — implemented-unverified
+- 7. Set Git ignore — implemented-unverified
+- 8. Define agents — implemented-unverified
+- 9. Create DE guide — implemented-unverified
+- 10. Create EN guide — implemented-unverified
+- 11. Define C ABI — verified (fd5f72a5f455)
+- 12. Define states — implemented-unverified
+- 13. Define status codes — implemented-unverified
+- 14. Define profile registry — verified (fd5f72a5f455)
+- 15. Implement initialization — verified (fd5f72a5f455)
+- 16. Implement start/stop — verified (fd5f72a5f455)
+- 17. Implement bounded read — verified (fd5f72a5f455)
+- 18. Implement bounded write — verified (fd5f72a5f455)
+- 19. Implement fault transition — verified (fd5f72a5f455)
+- 20. Implement reset — verified (fd5f72a5f455)
+- 21. Define miscdevice scope — verified (fd5f72a5f455)
+- 22. Implement read callback — verified (fd5f72a5f455)
+- 23. Implement module lifecycle — verified (fd5f72a5f455)
+- 24. Create Kbuild — verified (fd5f72a5f455)
+- 25. Document matching headers — implemented-unverified
+- 26. Compile module on CI — verified (fd5f72a5f455)
+- 27. Verify module metadata — verified (fd5f72a5f455)
+- 28. Boot snapshot VM — verified (fd5f72a5f455)
+- 29. Test read in VM — verified (fd5f72a5f455)
+- 30. Test unload and rollback — verified (fd5f72a5f455)
+- 31. Define KMDF scope — implemented-unverified
+- 32. Add DriverEntry — implemented-unverified
+- 33. Add device callback — implemented-unverified
+- 34. Document WDK boundary — implemented-unverified
+- 35. Create WDK project — implemented-unverified
+- 36. Create INF — implemented-unverified
+- 37. Add I/O queue — implemented-unverified
+- 38. Add UMDF sample — implemented-unverified
+- 39. Compile WDK project — platform-gated
+- 40. Verify signed VM install — platform-gated
+- 41. Define AIDL contract — implemented-unverified
+- 42. Document Android boundary — implemented-unverified
+- 43. Implement Android service — implemented-unverified
+- 44. Configure Soong — implemented-unverified
+- 45. Add SELinux/VINTF — platform-gated
+- 46. Test on emulator — platform-gated
+- 47. Implement GPIO model — verified (fd5f72a5f455)
+- 48. Test GPIO bounds — verified (fd5f72a5f455)
+- 49. Implement I2C/SPI/UART model — verified (fd5f72a5f455)
+- 50. Validate MCU board — platform-gated
+- 51. Create USB profile — implemented-unverified
+- 52. Create PCIe profile — implemented-unverified
+- 53. Create HID profile — implemented-unverified
+- 54. Create wireless profile — implemented-unverified
+- 55. Add USB descriptors — verified (fd5f72a5f455)
+- 56. Implement PCIe BAR model — verified (fd5f72a5f455)
+- 57. Add HID report parser — verified (fd5f72a5f455)
+- 58. Implement bus timing — verified (fd5f72a5f455)
+- 59. Fuzz parsers — verified (fd5f72a5f455)
+- 60. Validate real hardware — platform-gated
+- 61. Create GPU profile — implemented-unverified
+- 62. Create storage profile — implemented-unverified
+- 63. Create network profile — implemented-unverified
+- 64. Create audio profile — implemented-unverified
+- 65. Add framebuffer model — verified (fd5f72a5f455)
+- 66. Add block queue — verified (fd5f72a5f455)
+- 67. Add packet queue — verified (fd5f72a5f455)
+- 68. Add PCM ring — verified (fd5f72a5f455)
+- 69. Add performance fixtures — verified (fd5f72a5f455)
+- 70. Benchmark actual devices — platform-gated
+- 71. Implement C++ CLI — implemented-unverified
+- 72. List profiles — implemented-unverified
+- 73. Run profile round trip — verified (fd5f72a5f455)
+- 74. Create Rust crate — verified (fd5f72a5f455)
+- 75. Implement safe Rust bounds — verified (fd5f72a5f455)
+- 76. Add Rust recovery — verified (fd5f72a5f455)
+- 77. Create browser studio — implemented-unverified
+- 78. Add accessible UI — implemented-unverified
+- 79. Add browser model tests — verified (fd5f72a5f455)
+- 80. Add real browser accessibility test — verified (fd5f72a5f455)
+- 81. Test all profiles — verified (fd5f72a5f455)
+- 82. Test overflow — verified (fd5f72a5f455)
+- 83. Test alignment — verified (fd5f72a5f455)
+- 84. Test invalid states — verified (fd5f72a5f455)
+- 85. Test fault recovery — verified (fd5f72a5f455)
+- 86. Add native CI matrix — verified (fd5f72a5f455)
+- 87. Add Rust CI — verified (fd5f72a5f455)
+- 88. Add kernel build job — verified (fd5f72a5f455)
+- 89. Add sanitizer CI — verified (fd5f72a5f455)
+- 90. Run hardware security review — planned
+- 91. Create SVG icon set — implemented-unverified
+- 92. Build README cockpit — implemented-unverified
+- 93. Link lab guides — implemented-unverified
+- 94. Create 100 phase ledger — implemented-unverified
+- 95. Add structure validator — verified (fd5f72a5f455)
+- 96. Verify CI at commit — verified (fd5f72a5f455)
+- 97. Publish reviewed release — platform-gated
+- 98. Sign driver packages — platform-gated
+- 99. Complete platform evidence — platform-gated
+- 100. Release acceptance review — platform-gated

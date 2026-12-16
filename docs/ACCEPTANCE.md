@@ -41,3 +41,69 @@ No hardware driver installation, signing, production release, or bypass of signi
 The fix changes only the guest harness and evidence documentation. It selects a modern emulated CPU, disables virtual networking explicitly, and fails fast on guest mount errors. Re-run the entire CI matrix against the new commit before updating acceptance. Rollback: revert the fix commit; do not treat the original QEMU failure as passed.
 
 DE: Freigabe zurückgestellt. Die Windows- und Android-Referenzen benötigen native Toolchains, physische Tests erfordern reale Zielgeräte. Alle Nachweise beziehen sich auf die oben genannte Revision. Keine Produktivinstallation oder Signatur behauptet.
+
+## Wave 04: superseding evidence at fd5f72a5f455725aa39ecafdb4cd879542f949ac
+[Main CI run 49395337419](https://github.com/Pierreg99/CryoPG-DriverLab/actions/runs/49395337419) completed successfully, all nine jobs. [QEMU job](https://github.com/Pierreg99/CryoPG-DriverLab/actions/runs/49395337419/job/152030259529) log contains CRYO_QEMU_PASS. Init checks mount, insmod, exact read, rmmod and absent device node. This is a RAM-only disposable guest, not a persistent VM snapshot. [Sanitizer job](https://github.com/Pierreg99/CryoPG-DriverLab/actions/runs/49395337419/job/152030259416) log reports 17 CTests passed and 10,000 fuzz runs. Remaining job conclusions (native Linux/Windows/macOS, Rust, docs, kernel metadata and browser) are success. Historical failed/cancelled runs remain historical evidence, not current failures.
+
+- Phase 11: native SDK ABI exercised; verified at the above SHA within simulation/CI scope.
+- Phase 14: all 12 profiles exercised; verified at the above SHA within simulation/CI scope.
+- Phase 15: SDK initialization tests; verified at the above SHA within simulation/CI scope.
+- Phase 16: state transition tests; verified at the above SHA within simulation/CI scope.
+- Phase 17: bounded read tests; verified at the above SHA within simulation/CI scope.
+- Phase 18: bounded write tests; verified at the above SHA within simulation/CI scope.
+- Phase 19: fault tests; verified at the above SHA within simulation/CI scope.
+- Phase 20: reset tests; verified at the above SHA within simulation/CI scope.
+- Phase 21: guest virtual miscdevice; verified at the above SHA within simulation/CI scope.
+- Phase 22: guest read exact message; verified at the above SHA within simulation/CI scope.
+- Phase 23: guest load and unload; verified at the above SHA within simulation/CI scope.
+- Phase 24: kernel build; verified at the above SHA within simulation/CI scope.
+- Phase 26: kernel compile; verified at the above SHA within simulation/CI scope.
+- Phase 27: modinfo; verified at the above SHA within simulation/CI scope.
+- Phase 28: ephemeral RAM QEMU guest boot (no persistent snapshot); verified at the above SHA within simulation/CI scope.
+- Phase 29: guest exact read; verified at the above SHA within simulation/CI scope.
+- Phase 30: guest unload and device removal; verified at the above SHA within simulation/CI scope.
+- Phase 47: GPIO model; verified at the above SHA within simulation/CI scope.
+- Phase 48: GPIO tests; verified at the above SHA within simulation/CI scope.
+- Phase 49: I2C/SPI/UART model tests; verified at the above SHA within simulation/CI scope.
+- Phase 55: USB descriptor validation; verified at the above SHA within simulation/CI scope.
+- Phase 56: BAR model; verified at the above SHA within simulation/CI scope.
+- Phase 57: HID boot parser; verified at the above SHA within simulation/CI scope.
+- Phase 58: timing model; verified at the above SHA within simulation/CI scope.
+- Phase 59: 10,000 fuzz iterations; verified at the above SHA within simulation/CI scope.
+- Phase 65: framebuffer tests; verified at the above SHA within simulation/CI scope.
+- Phase 66: block queue tests; verified at the above SHA within simulation/CI scope.
+- Phase 67: packet queue tests; verified at the above SHA within simulation/CI scope.
+- Phase 68: PCM ring tests; verified at the above SHA within simulation/CI scope.
+- Phase 69: virtual benchmark smoke; verified at the above SHA within simulation/CI scope.
+- Phase 73: profile roundtrips; verified at the above SHA within simulation/CI scope.
+- Phase 74: cargo test; verified at the above SHA within simulation/CI scope.
+- Phase 75: Rust bounds; verified at the above SHA within simulation/CI scope.
+- Phase 76: Rust recovery; verified at the above SHA within simulation/CI scope.
+- Phase 79: Node model tests; verified at the above SHA within simulation/CI scope.
+- Phase 80: headless browser label/focus/interactions only; verified at the above SHA within simulation/CI scope.
+- Phase 81: all profile tests; verified at the above SHA within simulation/CI scope.
+- Phase 82: overflow tests; verified at the above SHA within simulation/CI scope.
+- Phase 83: alignment tests; verified at the above SHA within simulation/CI scope.
+- Phase 84: invalid states; verified at the above SHA within simulation/CI scope.
+- Phase 85: fault recovery; verified at the above SHA within simulation/CI scope.
+- Phase 86: native three OS CI; verified at the above SHA within simulation/CI scope.
+- Phase 87: Rust CI; verified at the above SHA within simulation/CI scope.
+- Phase 88: kernel job; verified at the above SHA within simulation/CI scope.
+- Phase 89: sanitizer CI; verified at the above SHA within simulation/CI scope.
+- Phase 95: repository validator; verified at the above SHA within simulation/CI scope.
+- Phase 96: all nine CI jobs; verified at the above SHA within simulation/CI scope.
+
+## Remaining gates
+- 39: Compile WDK project — BLOCKED / NOT_RUN.
+- 40: Verify signed VM install — BLOCKED / NOT_RUN.
+- 45: Add SELinux/VINTF — BLOCKED / NOT_RUN.
+- 46: Test on emulator — BLOCKED / NOT_RUN.
+- 50: Validate MCU board — BLOCKED / NOT_RUN.
+- 60: Validate real hardware — BLOCKED / NOT_RUN.
+- 70: Benchmark actual devices — BLOCKED / NOT_RUN.
+- 90: Run hardware security review — BLOCKED / NOT_RUN.
+- 97: Publish reviewed release — BLOCKED / NOT_RUN.
+- 98: Sign driver packages — BLOCKED / NOT_RUN.
+- 99: Complete platform evidence — BLOCKED / NOT_RUN.
+- 100: Release acceptance review — BLOCKED / NOT_RUN.
+Windows WDK and Android AOSP targets require provisioned compatible environments; actual device tests need named physical boards. No signing key or authorized release. New documentation revision must pass its own CI. Release decision HOLD.
