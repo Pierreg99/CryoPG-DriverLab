@@ -516,7 +516,9 @@
       "docs/WAVE-07.md",
       "drivers/android/aosp_build_gate.sh",
       "drivers/android/test_aosp_build_gate.py",
-      "docs/WAVE-08.md"
+      "docs/WAVE-08.md",
+      "drivers/android/test_aosp_artifacts.py",
+      "docs/WAVE-09.md"
     ]
   },
   {
@@ -528,7 +530,9 @@
       "drivers/android/Android.bp",
       "drivers/android/aosp_build_gate.sh",
       "drivers/android/test_aosp_build_gate.py",
-      "docs/WAVE-08.md"
+      "docs/WAVE-08.md",
+      "drivers/android/test_aosp_artifacts.py",
+      "docs/WAVE-09.md"
     ]
   },
   {
@@ -553,7 +557,9 @@
       "docs/WAVE-06.md",
       "drivers/android/aosp_build_gate.sh",
       "drivers/android/test_aosp_build_gate.py",
-      "docs/WAVE-08.md"
+      "docs/WAVE-08.md",
+      "drivers/android/test_aosp_artifacts.py",
+      "docs/WAVE-09.md"
     ]
   },
   {
@@ -1104,7 +1110,11 @@
     "stage": "Security & QA",
     "task": "Run hardware security review",
     "status": "planned",
-    "evidence": []
+    "evidence": [
+      "drivers/android/aosp_build_gate.sh",
+      "drivers/android/test_aosp_artifacts.py",
+      "docs/WAVE-09.md"
+    ]
   },
   {
     "id": 91,
@@ -1201,7 +1211,11 @@
     "stage": "Design & Release",
     "task": "Complete platform evidence",
     "status": "platform-gated",
-    "evidence": []
+    "evidence": [
+      "drivers/android/aosp_build_gate.sh",
+      "drivers/android/test_aosp_artifacts.py",
+      "docs/WAVE-09.md"
+    ]
   },
   {
     "id": 100,
