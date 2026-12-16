@@ -393,7 +393,11 @@
     "status": "implemented-unverified",
     "evidence": [
       "drivers/windows/driver.c",
-      "drivers/windows/README.md"
+      "drivers/windows/README.md",
+      "drivers/windows/read_payload.h",
+      "drivers/windows/device_interface.h",
+      "drivers/windows/test_read_payload.c",
+      "docs/WAVE-12.md"
     ]
   },
   {
@@ -403,7 +407,11 @@
     "status": "implemented-unverified",
     "evidence": [
       "drivers/windows/driver.c",
-      "drivers/windows/README.md"
+      "drivers/windows/README.md",
+      "drivers/windows/read_payload.h",
+      "drivers/windows/device_interface.h",
+      "drivers/windows/test_read_payload.c",
+      "docs/WAVE-12.md"
     ]
   },
   {
@@ -413,7 +421,11 @@
     "status": "implemented-unverified",
     "evidence": [
       "drivers/windows/driver.c",
-      "drivers/windows/README.md"
+      "drivers/windows/README.md",
+      "drivers/windows/read_payload.h",
+      "drivers/windows/device_interface.h",
+      "drivers/windows/test_read_payload.c",
+      "docs/WAVE-12.md"
     ]
   },
   {
@@ -450,7 +462,11 @@
     "task": "Add I/O queue",
     "status": "implemented-unverified",
     "evidence": [
-      "drivers/windows/driver.c"
+      "drivers/windows/driver.c",
+      "drivers/windows/read_payload.h",
+      "drivers/windows/device_interface.h",
+      "drivers/windows/test_read_payload.c",
+      "docs/WAVE-12.md"
     ]
   },
   {
@@ -459,7 +475,11 @@
     "task": "Add UMDF sample",
     "status": "implemented-unverified",
     "evidence": [
-      "drivers/windows/umdf/driver.cpp"
+      "drivers/windows/umdf/driver.cpp",
+      "drivers/windows/read_payload.h",
+      "drivers/windows/device_interface.h",
+      "drivers/windows/test_read_payload.c",
+      "docs/WAVE-12.md"
     ]
   },
   {
@@ -475,7 +495,11 @@
       "docs/WAVE-10.md",
       "drivers/windows/pe_gate.py",
       "drivers/windows/test_pe_gate.py",
-      "docs/WAVE-11.md"
+      "docs/WAVE-11.md",
+      "drivers/windows/read_payload.h",
+      "drivers/windows/device_interface.h",
+      "drivers/windows/test_read_payload.c",
+      "docs/WAVE-12.md"
     ]
   },
   {
@@ -486,7 +510,11 @@
     "evidence": [
       "drivers/windows/pe_gate.py",
       "drivers/windows/test_pe_gate.py",
-      "docs/WAVE-11.md"
+      "docs/WAVE-11.md",
+      "drivers/windows/read_payload.h",
+      "drivers/windows/device_interface.h",
+      "drivers/windows/test_read_payload.c",
+      "docs/WAVE-12.md"
     ]
   },
   {
@@ -1130,7 +1158,11 @@
       "docs/WAVE-10.md",
       "drivers/windows/pe_gate.py",
       "drivers/windows/test_pe_gate.py",
-      "docs/WAVE-11.md"
+      "docs/WAVE-11.md",
+      "drivers/windows/read_payload.h",
+      "drivers/windows/device_interface.h",
+      "drivers/windows/test_read_payload.c",
+      "docs/WAVE-12.md"
     ]
   },
   {

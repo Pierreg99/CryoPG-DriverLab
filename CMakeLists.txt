@@ -39,3 +39,7 @@ add_test(NAME virtual_benchmark_smoke COMMAND model-bench)
 # Portable Android service logic; does not compile or link Android Binder.
 add_executable(test_android_read drivers/android/test_android_read.cpp)
 add_test(NAME android_read_model COMMAND test_android_read)
+
+# Pure payload logic shared by the Windows WDF samples; not a WDK compilation.
+add_executable(test_windows_read drivers/windows/test_read_payload.c)
+add_test(NAME windows_read_payload COMMAND test_windows_read)
