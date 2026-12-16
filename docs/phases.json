@@ -78,7 +78,7 @@
     "id": 6,
     "stage": "Foundation",
     "task": "Set CMake",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "README.md",
       "AGENTS.md",
@@ -86,8 +86,10 @@
       "CMakeLists.txt",
       ".gitignore",
       "masterclass/de/README.md",
-      "masterclass/en/README.md"
-    ]
+      "masterclass/en/README.md",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "620a05d9ec76cb0af69dd6a1b7091af9fdeecb3b"
   },
   {
     "id": 7,
@@ -165,21 +167,25 @@
     "id": 12,
     "stage": "SDK",
     "task": "Define states",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "include/cryo/driver.h",
-      "src/driver.c"
-    ]
+      "src/driver.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "620a05d9ec76cb0af69dd6a1b7091af9fdeecb3b"
   },
   {
     "id": 13,
     "stage": "SDK",
     "task": "Define status codes",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "include/cryo/driver.h",
-      "src/driver.c"
-    ]
+      "src/driver.c",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "620a05d9ec76cb0af69dd6a1b7091af9fdeecb3b"
   },
   {
     "id": 14,
@@ -532,7 +538,10 @@
       "drivers/android/client_smoke.cpp",
       "drivers/android/Android.bp",
       "drivers/android/README.md",
-      "docs/WAVE-05.md"
+      "docs/WAVE-05.md",
+      "drivers/android/emulator_gate.py",
+      "drivers/android/test_emulator_gate.py",
+      "docs/WAVE-06.md"
     ]
   },
   {
@@ -586,53 +595,61 @@
     "id": 51,
     "stage": "Hardware buses",
     "task": "Create USB profile",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "src/driver.c",
       "labs/usb/README.md",
       "labs/pcie/README.md",
       "labs/hid/README.md",
-      "labs/wireless/README.md"
-    ]
+      "labs/wireless/README.md",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "620a05d9ec76cb0af69dd6a1b7091af9fdeecb3b"
   },
   {
     "id": 52,
     "stage": "Hardware buses",
     "task": "Create PCIe profile",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "src/driver.c",
       "labs/usb/README.md",
       "labs/pcie/README.md",
       "labs/hid/README.md",
-      "labs/wireless/README.md"
-    ]
+      "labs/wireless/README.md",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "620a05d9ec76cb0af69dd6a1b7091af9fdeecb3b"
   },
   {
     "id": 53,
     "stage": "Hardware buses",
     "task": "Create HID profile",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "src/driver.c",
       "labs/usb/README.md",
       "labs/pcie/README.md",
       "labs/hid/README.md",
-      "labs/wireless/README.md"
-    ]
+      "labs/wireless/README.md",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "620a05d9ec76cb0af69dd6a1b7091af9fdeecb3b"
   },
   {
     "id": 54,
     "stage": "Hardware buses",
     "task": "Create wireless profile",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "src/driver.c",
       "labs/usb/README.md",
       "labs/pcie/README.md",
       "labs/hid/README.md",
-      "labs/wireless/README.md"
-    ]
+      "labs/wireless/README.md",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "620a05d9ec76cb0af69dd6a1b7091af9fdeecb3b"
   },
   {
     "id": 55,
@@ -705,53 +722,61 @@
     "id": 61,
     "stage": "Subsystems",
     "task": "Create GPU profile",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "src/driver.c",
       "labs/gpu/README.md",
       "labs/storage/README.md",
       "labs/network/README.md",
-      "labs/audio/README.md"
-    ]
+      "labs/audio/README.md",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "620a05d9ec76cb0af69dd6a1b7091af9fdeecb3b"
   },
   {
     "id": 62,
     "stage": "Subsystems",
     "task": "Create storage profile",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "src/driver.c",
       "labs/gpu/README.md",
       "labs/storage/README.md",
       "labs/network/README.md",
-      "labs/audio/README.md"
-    ]
+      "labs/audio/README.md",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "620a05d9ec76cb0af69dd6a1b7091af9fdeecb3b"
   },
   {
     "id": 63,
     "stage": "Subsystems",
     "task": "Create network profile",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "src/driver.c",
       "labs/gpu/README.md",
       "labs/storage/README.md",
       "labs/network/README.md",
-      "labs/audio/README.md"
-    ]
+      "labs/audio/README.md",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "620a05d9ec76cb0af69dd6a1b7091af9fdeecb3b"
   },
   {
     "id": 64,
     "stage": "Subsystems",
     "task": "Create audio profile",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "src/driver.c",
       "labs/gpu/README.md",
       "labs/storage/README.md",
       "labs/network/README.md",
-      "labs/audio/README.md"
-    ]
+      "labs/audio/README.md",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "620a05d9ec76cb0af69dd6a1b7091af9fdeecb3b"
   },
   {
     "id": 65,
@@ -823,13 +848,15 @@
     "id": 71,
     "stage": "Studio & Rust",
     "task": "Implement C++ CLI",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "apps/driver-studio/main.cpp",
       "rust/src/lib.rs",
       "apps/driver-studio/index.html",
-      "tests/studio.test.cjs"
-    ]
+      "tests/studio.test.cjs",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "620a05d9ec76cb0af69dd6a1b7091af9fdeecb3b"
   },
   {
     "id": 72,
@@ -1067,13 +1094,15 @@
     "id": 91,
     "stage": "Design & Release",
     "task": "Create SVG icon set",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "README.md",
       "docs/phases.json",
       "tools/check_repo.py",
-      "assets/icons/kernel.svg"
-    ]
+      "assets/icons/kernel.svg",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "620a05d9ec76cb0af69dd6a1b7091af9fdeecb3b"
   },
   {
     "id": 92,
@@ -1103,13 +1132,15 @@
     "id": 94,
     "stage": "Design & Release",
     "task": "Create 100 phase ledger",
-    "status": "implemented-unverified",
+    "status": "verified",
     "evidence": [
       "README.md",
       "docs/phases.json",
       "tools/check_repo.py",
-      "assets/icons/kernel.svg"
-    ]
+      "assets/icons/kernel.svg",
+      "docs/ACCEPTANCE.md"
+    ],
+    "verified_commit": "620a05d9ec76cb0af69dd6a1b7091af9fdeecb3b"
   },
   {
     "id": 95,

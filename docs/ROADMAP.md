@@ -1,20 +1,20 @@
 # 100-phase delivery ledger
 
-Verified means scoped evidence at the recorded commit, not a claim for subsequent revisions. [Acceptance](ACCEPTANCE.md).
+Verified means scoped evidence at recorded commit, not a claim for subsequent revisions. [Acceptance](ACCEPTANCE.md) · [Wave 06](WAVE-06.md).
 
 - 1. Inventory baseline — implemented-unverified
 - 2. Create feature branch — implemented-unverified
 - 3. Define scope — implemented-unverified
 - 4. Define threat model — implemented-unverified
 - 5. Set source layout — implemented-unverified
-- 6. Set CMake — implemented-unverified
+- 6. Set CMake — verified (620a05d9ec76)
 - 7. Set Git ignore — implemented-unverified
 - 8. Define agents — implemented-unverified
 - 9. Create DE guide — implemented-unverified
 - 10. Create EN guide — implemented-unverified
 - 11. Define C ABI — verified (fd5f72a5f455)
-- 12. Define states — implemented-unverified
-- 13. Define status codes — implemented-unverified
+- 12. Define states — verified (620a05d9ec76)
+- 13. Define status codes — verified (620a05d9ec76)
 - 14. Define profile registry — verified (fd5f72a5f455)
 - 15. Implement initialization — verified (fd5f72a5f455)
 - 16. Implement start/stop — verified (fd5f72a5f455)
@@ -52,27 +52,27 @@ Verified means scoped evidence at the recorded commit, not a claim for subsequen
 - 48. Test GPIO bounds — verified (fd5f72a5f455)
 - 49. Implement I2C/SPI/UART model — verified (fd5f72a5f455)
 - 50. Validate MCU board — platform-gated
-- 51. Create USB profile — implemented-unverified
-- 52. Create PCIe profile — implemented-unverified
-- 53. Create HID profile — implemented-unverified
-- 54. Create wireless profile — implemented-unverified
+- 51. Create USB profile — verified (620a05d9ec76)
+- 52. Create PCIe profile — verified (620a05d9ec76)
+- 53. Create HID profile — verified (620a05d9ec76)
+- 54. Create wireless profile — verified (620a05d9ec76)
 - 55. Add USB descriptors — verified (fd5f72a5f455)
 - 56. Implement PCIe BAR model — verified (fd5f72a5f455)
 - 57. Add HID report parser — verified (fd5f72a5f455)
 - 58. Implement bus timing — verified (fd5f72a5f455)
 - 59. Fuzz parsers — verified (fd5f72a5f455)
 - 60. Validate real hardware — platform-gated
-- 61. Create GPU profile — implemented-unverified
-- 62. Create storage profile — implemented-unverified
-- 63. Create network profile — implemented-unverified
-- 64. Create audio profile — implemented-unverified
+- 61. Create GPU profile — verified (620a05d9ec76)
+- 62. Create storage profile — verified (620a05d9ec76)
+- 63. Create network profile — verified (620a05d9ec76)
+- 64. Create audio profile — verified (620a05d9ec76)
 - 65. Add framebuffer model — verified (fd5f72a5f455)
 - 66. Add block queue — verified (fd5f72a5f455)
 - 67. Add packet queue — verified (fd5f72a5f455)
 - 68. Add PCM ring — verified (fd5f72a5f455)
 - 69. Add performance fixtures — verified (fd5f72a5f455)
 - 70. Benchmark actual devices — platform-gated
-- 71. Implement C++ CLI — implemented-unverified
+- 71. Implement C++ CLI — verified (620a05d9ec76)
 - 72. List profiles — implemented-unverified
 - 73. Run profile round trip — verified (fd5f72a5f455)
 - 74. Create Rust crate — verified (fd5f72a5f455)
@@ -92,10 +92,10 @@ Verified means scoped evidence at the recorded commit, not a claim for subsequen
 - 88. Add kernel build job — verified (fd5f72a5f455)
 - 89. Add sanitizer CI — verified (fd5f72a5f455)
 - 90. Run hardware security review — planned
-- 91. Create SVG icon set — implemented-unverified
+- 91. Create SVG icon set — verified (620a05d9ec76)
 - 92. Build README cockpit — implemented-unverified
 - 93. Link lab guides — implemented-unverified
-- 94. Create 100 phase ledger — implemented-unverified
+- 94. Create 100 phase ledger — verified (620a05d9ec76)
 - 95. Add structure validator — verified (fd5f72a5f455)
 - 96. Verify CI at commit — verified (fd5f72a5f455)
 - 97. Publish reviewed release — platform-gated
