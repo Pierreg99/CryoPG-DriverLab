@@ -654,7 +654,12 @@
     "stage": "Android & Embedded",
     "task": "Validate MCU board",
     "status": "platform-gated",
-    "evidence": []
+    "evidence": [
+      "drivers/embedded/gpio_sim.h",
+      "tests/test_gpio_input.c",
+      "docs/WAVE-15.md"
+    ],
+    "scope": "Expanded portable GPIO simulation tested; actual MCU board validation NOT_RUN."
   },
   {
     "id": 51,

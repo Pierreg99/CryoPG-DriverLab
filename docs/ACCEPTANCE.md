@@ -156,3 +156,6 @@ PR #12 [CI 49728905218](https://github.com/Pierreg99/CryoPG-DriverLab/actions/ru
 
 ## Wave 14 regression evidence
 PR #12 CI 49736416644 at 4fbec940d5be658f219167663e9538f6d55ba455: all nine jobs succeeded; Windows 153214470537 and sanitizer 153214470551 show 20/20 CTests including CLI catalog; 10,000 fuzz runs; QEMU 153214470489 PASS; 20 Python gate tests. WDK probe found MSBuild via vswhere and no kernel headers/libs at scanned location. Phase 2 accepted for observed prior branch/PR workflow only. 64 prior scoped acceptances preserved. [Wave 14](WAVE-14.md) records new focused portable test; native WDF deny callbacks are NOT_RUN.
+
+## Wave 15 regression evidence
+PR #13 CI 49737671203 at 432afff4873e3c6d2c8f38ed15b57feb9e50a3c6: all nine jobs succeeded; Windows 153218571215 and sanitizer 153218571445 logs show 21/21 CTests including sdk_failure_atomicity; 10,000 fuzz runs; QEMU 153218571217 PASS; 20 Python gate tests. MSBuild discoverable via vswhere, no WDK headers or x64 kernel libraries at probed path. 65 prior scoped acceptances preserved. [Wave 15](WAVE-15.md) records new focused GPIO tests; no board acceptance.

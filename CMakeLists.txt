@@ -50,3 +50,6 @@ add_test(NAME studio_cli_catalog COMMAND ${CMAKE_COMMAND} "-DSTUDIO=$<TARGET_FIL
 add_executable(test_driver_boundaries tests/test_driver_boundaries.c)
 target_link_libraries(test_driver_boundaries PRIVATE cryo_driver)
 add_test(NAME sdk_failure_atomicity COMMAND test_driver_boundaries)
+
+add_executable(test_gpio_input tests/test_gpio_input.c)
+add_test(NAME gpio_input_output COMMAND test_gpio_input)

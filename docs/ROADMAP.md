@@ -1,6 +1,17 @@
 # 100-phase delivery ledger
 
-Verified means scoped evidence at recorded commit, not a claim for subsequent revisions. [Acceptance](ACCEPTANCE.md) · [Wave 14](WAVE-14.md).
+Verified means scoped evidence at recorded commit, not a claim for subsequent revisions. [Acceptance](ACCEPTANCE.md) · [Wave 15](WAVE-15.md).
+
+## Delivery sequence / Lieferreihenfolge
+[Progress](PROGRESS.md) · [Plan](PLAN.md) · [Handoff](HANDOFF.md) · [Handover](HANDOVER.md) · [Evidence](EVIDENCE.md)
+
+**Evidence baseline / Nachweisstand:** `aae22e28b996462a66cae9cbf67f7c9deaa397c9` · [PR #14](https://github.com/Pierreg99/CryoPG-DriverLab/pull/14) · [CI 49931640408](https://github.com/Pierreg99/CryoPG-DriverLab/actions/runs/49931640408).
+
+SUCCESS — 9/9 jobs; 22/22 CTests and 10,000 fuzz runs in inspected logs. New documentation revision has separate CI evidence. Release HOLD.
+
+Prioritize regression and security before platform acceptance, then packaging and release. Detailed tasks and dependencies: [PLAN](PLAN.md). The ledger below preserves all existing phase entries and scopes.
+
+## Phase ledger / Phasenliste
 
 - 1. Inventory baseline — implemented-unverified
 - 2. Create feature branch — verified (4fbec940d5be) — Observed prior feature branch astra/driverlab-wave-12 and PR #12 exact HEAD before externally merged state; branch workflow only.
@@ -51,7 +62,7 @@ Verified means scoped evidence at recorded commit, not a claim for subsequent re
 - 47. Implement GPIO model — verified (fd5f72a5f455)
 - 48. Test GPIO bounds — verified (fd5f72a5f455)
 - 49. Implement I2C/SPI/UART model — verified (fd5f72a5f455)
-- 50. Validate MCU board — platform-gated
+- 50. Validate MCU board — platform-gated — Expanded portable GPIO simulation tested; actual MCU board validation NOT_RUN.
 - 51. Create USB profile — verified (620a05d9ec76)
 - 52. Create PCIe profile — verified (620a05d9ec76)
 - 53. Create HID profile — verified (620a05d9ec76)
