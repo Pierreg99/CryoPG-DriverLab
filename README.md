@@ -5,6 +5,23 @@
 <a href="masterclass/de/README.md">🇩🇪 Masterclass</a> · <a href="masterclass/en/README.md">🇬🇧 Masterclass</a> · <a href="apps/driver-studio/index.html">Driver Studio source</a> · <a href="docs/ROADMAP.md">100-phase roadmap</a> · <a href="https://github.com/Pierreg99/CryoPg-DriverLab/actions">CI/CD</a>
 </div>
 
+![CRYO // DRIVER LAB — engineering cockpit](assets/cta/hero.svg)
+
+## Delivery navigation / Projektnavigation
+
+
+[![ROADMAP — 100 phases / Phasen](assets/cta/roadmap.svg)](docs/ROADMAP.md) [![PROGRESS — Evidence / Nachweise](assets/cta/progress.svg)](docs/PROGRESS.md)
+
+[![PLAN — Next waves / Etappen](assets/cta/plan.svg)](docs/PLAN.md) [![HANDOFF — Engineering tasks](assets/cta/handoff.svg)](docs/HANDOFF.md)
+
+[![HANDOVER — Operations / Betrieb](assets/cta/handover.svg)](docs/HANDOVER.md) [![EVIDENCE — CI / Review](assets/cta/evidence.svg)](docs/EVIDENCE.md)
+
+[ROADMAP](docs/ROADMAP.md) · [PROGRESS](docs/PROGRESS.md) · [PLAN](docs/PLAN.md) · [HANDOFF](docs/HANDOFF.md) · [HANDOVER](docs/HANDOVER.md) · [EVIDENCE](docs/EVIDENCE.md)
+
+**Wave 15 evidence baseline:** 65/100 scoped verifications · 23 artifacts awaiting acceptance · 12 open/platform gates. [CI evidence at recorded revision](https://github.com/Pierreg99/CryoPG-DriverLab/actions/runs/49931640408). Not a production completion percentage. Release HOLD.
+
+DE: Abnahmen gelten nur für den dokumentierten Umfang und Commit. EN: Scoped acceptances are not full release approval.
+
 > Educational foundation. Portable virtual devices, not production hardware drivers. Platform examples have separate acceptance gates.
 
 ## Engineering cockpit

@@ -2,6 +2,17 @@
 
 Verified means scoped evidence at recorded commit, not a claim for subsequent revisions. [Acceptance](ACCEPTANCE.md) · [Wave 15](WAVE-15.md).
 
+## Delivery sequence / Lieferreihenfolge
+[Progress](PROGRESS.md) · [Plan](PLAN.md) · [Handoff](HANDOFF.md) · [Handover](HANDOVER.md) · [Evidence](EVIDENCE.md)
+
+**Evidence baseline / Nachweisstand:** `aae22e28b996462a66cae9cbf67f7c9deaa397c9` · [PR #14](https://github.com/Pierreg99/CryoPG-DriverLab/pull/14) · [CI 49931640408](https://github.com/Pierreg99/CryoPG-DriverLab/actions/runs/49931640408).
+
+SUCCESS — 9/9 jobs; 22/22 CTests and 10,000 fuzz runs in inspected logs. New documentation revision has separate CI evidence. Release HOLD.
+
+Prioritize regression and security before platform acceptance, then packaging and release. Detailed tasks and dependencies: [PLAN](PLAN.md). The ledger below preserves all existing phase entries and scopes.
+
+## Phase ledger / Phasenliste
+
 - 1. Inventory baseline — implemented-unverified
 - 2. Create feature branch — verified (4fbec940d5be) — Observed prior feature branch astra/driverlab-wave-12 and PR #12 exact HEAD before externally merged state; branch workflow only.
 - 3. Define scope — implemented-unverified
