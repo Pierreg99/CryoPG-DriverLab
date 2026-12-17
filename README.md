@@ -61,3 +61,6 @@ C SDK: 12 bounded virtual profiles; C++ CLI; safe Rust model; browser simulator.
 
 ## Wave 15
 [Bidirectional GPIO simulation and platform evidence](docs/WAVE-15.md).
+
+## Documentation SDK / Cockpit V2
+[SDK & reproducible commands](docs/DOCS-SDK.md) · [Generated progress](docs/PROGRESS.generated.md) · [Changelog](CHANGELOG.md). Offline, standard library only; CI import never grants approval.

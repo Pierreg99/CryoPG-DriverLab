@@ -14,3 +14,6 @@ Allowed next scope: tests, portable SDK, CI diagnosis and WDK build preflight; p
 DE: Keine ungeprüften Merges oder Kosten; Blocker in Evidence dokumentieren. EN: No unreviewed merges or spending; document blockers in Evidence.
 
 [Plan](PLAN.md) · [Evidence](EVIDENCE.md) · [Agent contract](../AGENTS.md)
+
+## Documentation V2 handoff
+Run `python tools/docs_sdk.py validate` and the focused SDK tests before review; resolve missing links, malformed SVG or drift without editing the ledger to manufacture a pass. Existing product regression remains required. [SDK](DOCS-SDK.md).
