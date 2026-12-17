@@ -56,3 +56,6 @@ SUCCESS — 9/9 jobs; 22/22 CTests and 10,000 fuzz runs in inspected logs. New d
 DE: Lokale und entfernte Nachweise sind revisionsgebunden; offene Gates bleiben offen. EN: Local and remote evidence is revision-scoped; open gates remain open.
 
 [Roadmap](ROADMAP.md) · [Evidence](EVIDENCE.md) · [README](../README.md)
+
+## V2 generated view
+[Current ledger summary](PROGRESS.generated.md) is reproducible with `python tools/docs_sdk.py progress`; this historical page retains its original evidence baseline. See [SDK](DOCS-SDK.md).

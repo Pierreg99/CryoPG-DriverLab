@@ -13,3 +13,6 @@ Recovery: record exact HEAD and failed command, preserve existing evidence and p
 DE: Betrieb nur im dokumentierten Umfang; keine automatische Veröffentlichung. EN: Operate only within the documented scope; no automatic publishing.
 
 [Security](../SECURITY.md) · [Plan](PLAN.md) · [Progress](PROGRESS.md) · [Handoff](HANDOFF.md)
+
+## Documentation V2 operation
+SDK runs offline from a trusted checkout; generated progress is derived, not authoritative. CI inputs are untrusted metadata. Revert the V2 documentation commit on its branch if necessary. [SDK](DOCS-SDK.md).

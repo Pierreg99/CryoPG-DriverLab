@@ -16,3 +16,6 @@ Dependencies: P0 before platform acceptance; P1/P2 only with available authorize
 Owner: project maintainer; Astra prepares bounded reviewable changes. At most two development tasks across both projects; one atomic commit per coherent slice; no automatic merge, publishing, spending or privilege escalation. DE: Erst Regression, dann Plattformnachweise, dann Freigabe. EN: Regression first, then platform evidence, then approval.
 
 [Handoff](HANDOFF.md) · [Handover](HANDOVER.md)
+
+## Documentation V2 maintenance gate
+After changing phases.json regenerate the derived progress view, run SDK tests and validate the checkout. Review CI on the exact new SHA; do not infer acceptance from the generated table. [SDK](DOCS-SDK.md).

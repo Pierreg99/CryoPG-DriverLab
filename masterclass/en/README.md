@@ -36,3 +36,9 @@ Start with the portable SDK; learn device lifecycle, bounds checking, alignment,
 
 ## Virtual & Security
 [Lab](../../labs/virtual/README.md). Fault injection and lifecycle checks. Exercise: run profile, document failure behavior, compare with platform requirements.
+
+## Documentation engineering lab V2
+1. Run `python tools/docs_sdk.py progress` and compare the generated table with the ledger.
+2. Run `python tools/docs_sdk.py validate` and `python -m unittest discover -s tests -p test_docs_sdk.py -v`.
+3. In a temporary copy test a missing link, unsafe SVG and incorrect CI SHA. Expected: rejection, no ledger mutation.
+4. Import the local CI sample using the [SDK guide](../../docs/DOCS-SDK.md). Imported metadata is not authenticated and does not grant approval. No network or automatic publishing.
