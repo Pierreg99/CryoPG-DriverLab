@@ -64,3 +64,8 @@ C SDK: 12 bounded virtual profiles; C++ CLI; safe Rust model; browser simulator.
 
 ## Documentation SDK / Cockpit V2
 [SDK & reproducible commands](docs/DOCS-SDK.md) · [Generated progress](docs/PROGRESS.generated.md) · [Changelog](CHANGELOG.md). Offline, standard library only; CI import never grants approval.
+
+## Documentation Cockpit V3
+![Generated phase progress](docs/generated/progress.svg)
+
+[Generated roadmap](docs/generated/ROADMAP.generated.md) · [Plugin DAG](docs/generated/plugins.svg) · [SDK v3 & signed evidence guide](docs/DOCS-V3.md). Signatures never authorize release.

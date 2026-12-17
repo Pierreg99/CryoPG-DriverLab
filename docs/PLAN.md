@@ -19,3 +19,6 @@ Owner: project maintainer; Astra prepares bounded reviewable changes. At most tw
 
 ## Documentation V2 maintenance gate
 After changing phases.json regenerate the derived progress view, run SDK tests and validate the checkout. Review CI on the exact new SHA; do not infer acceptance from the generated table. [SDK](DOCS-SDK.md).
+
+## V3 maintenance
+Run `python tools/docs_v3.py check` and focused V2/V3 tests; review generated changes, signed evidence and unresolved platform gates. Never store private keys or treat a signed packet as release approval. [V3 guide](DOCS-V3.md).

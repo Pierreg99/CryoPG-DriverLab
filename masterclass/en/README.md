@@ -42,3 +42,6 @@ Start with the portable SDK; learn device lifecycle, bounds checking, alignment,
 2. Run `python tools/docs_sdk.py validate` and `python -m unittest discover -s tests -p test_docs_sdk.py -v`.
 3. In a temporary copy test a missing link, unsafe SVG and incorrect CI SHA. Expected: rejection, no ledger mutation.
 4. Import the local CI sample using the [SDK guide](../../docs/DOCS-SDK.md). Imported metadata is not authenticated and does not grant approval. No network or automatic publishing.
+
+## V3 evidence engineering
+Run V2/V3 regression and packaging using the [V3 guide](../../docs/DOCS-V3.md). Test cycles and tampered evidence in a temporary copy. Use test keys only. Signed evidence does not replace actual platform tests or human approval.

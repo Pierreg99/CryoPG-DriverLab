@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "plugins": [
+    {"id":"roadmap","capability":"roadmap","requires":[]},
+    {"id":"dashboard","capability":"dashboard","requires":["roadmap"]},
+    {"id":"dag","capability":"dag","requires":["dashboard"]},
+    {"id":"package","capability":"package","requires":["dag"]}
+  ]
+}
