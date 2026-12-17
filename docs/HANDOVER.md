@@ -16,3 +16,6 @@ DE: Betrieb nur im dokumentierten Umfang; keine automatische Veröffentlichung. 
 
 ## Documentation V2 operation
 SDK runs offline from a trusted checkout; generated progress is derived, not authoritative. CI inputs are untrusted metadata. Revert the V2 documentation commit on its branch if necessary. [SDK](DOCS-SDK.md).
+
+## V3 maintenance
+Run `python tools/docs_v3.py check` and focused V2/V3 tests; review generated changes, signed evidence and unresolved platform gates. Never store private keys or treat a signed packet as release approval. [V3 guide](DOCS-V3.md).

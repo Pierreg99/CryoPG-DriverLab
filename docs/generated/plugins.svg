@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="304" viewBox="0 0 600 304">
+<title>Plugin dependency graph</title><desc>Arrows point from prerequisite to dependent plugin.</desc>
+<rect width="600" height="304" rx="12" fill="#080D26"/>
+<rect x="20" y="24" width="240" height="42" rx="8" fill="#1B1F49" stroke="#58F4EC"/>
+<text x="32" y="50" font-size="15" fill="#E8EBFF">roadmap: roadmap</text>
+<path d="M260 45 H356 V113 H266 M266 113 l8 -5 M266 113 l8 5" fill="none" stroke="#9898FF" stroke-width="2"/>
+<rect x="20" y="92" width="240" height="42" rx="8" fill="#1B1F49" stroke="#58F4EC"/>
+<text x="32" y="118" font-size="15" fill="#E8EBFF">dashboard: dashboard</text>
+<path d="M260 113 H422 V181 H266 M266 181 l8 -5 M266 181 l8 5" fill="none" stroke="#9898FF" stroke-width="2"/>
+<rect x="20" y="160" width="240" height="42" rx="8" fill="#1B1F49" stroke="#58F4EC"/>
+<text x="32" y="186" font-size="15" fill="#E8EBFF">dag: dag</text>
+<path d="M260 181 H488 V249 H266 M266 249 l8 -5 M266 249 l8 5" fill="none" stroke="#9898FF" stroke-width="2"/>
+<rect x="20" y="228" width="240" height="42" rx="8" fill="#1B1F49" stroke="#58F4EC"/>
+<text x="32" y="254" font-size="15" fill="#E8EBFF">package: package</text>
+</svg>

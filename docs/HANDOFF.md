@@ -17,3 +17,6 @@ DE: Keine ungeprüften Merges oder Kosten; Blocker in Evidence dokumentieren. EN
 
 ## Documentation V2 handoff
 Run `python tools/docs_sdk.py validate` and the focused SDK tests before review; resolve missing links, malformed SVG or drift without editing the ledger to manufacture a pass. Existing product regression remains required. [SDK](DOCS-SDK.md).
+
+## V3 maintenance
+Run `python tools/docs_v3.py check` and focused V2/V3 tests; review generated changes, signed evidence and unresolved platform gates. Never store private keys or treat a signed packet as release approval. [V3 guide](DOCS-V3.md).

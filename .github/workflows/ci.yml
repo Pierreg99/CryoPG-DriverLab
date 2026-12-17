@@ -31,8 +31,10 @@ jobs:
       - uses: actions/checkout@v4
       - run: node tests/studio.test.cjs
       - run: python3 tools/check_repo.py
-      - run: python3 -m unittest discover -s tests -p test_docs_sdk.py -v
+      - run: python3 -m unittest discover -s tests -p 'test_docs*.py' -v
       - run: python3 tools/docs_sdk.py validate
+      - run: python3 tools/docs_v3.py check
+      - run: python3 -c "from pathlib import Path; from tools.docs_v3 import package; import hashlib; a=package(Path('.')); assert a==package(Path('.')); print(hashlib.sha256(a).hexdigest())"
       - run: python3 -m unittest discover -s drivers/windows -p 'test_pe_gate.py' -v
       - run: python3 -m unittest discover -s drivers/android -p 'test_emulator_gate.py' -v
       - run: python3 -m unittest discover -s drivers/android -p 'test_emulator_hashes.py' -v

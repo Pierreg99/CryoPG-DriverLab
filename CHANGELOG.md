@@ -1,5 +1,10 @@
 # Changelog / Änderungsprotokoll
 
+## Unreleased — Documentation Cockpit V3
+- Declarative plugin DAG, derived roadmap and two SVG views.
+- Ed25519 review packets, pinned keys, artifact identity and fail-closed review gates.
+- Reproducible SDK ZIP and integrated V2/V3 tests; no release approval.
+
 ## Unreleased — Documentation Cockpit V2
 - Portable offline Python documentation SDK v1, deterministic progress generation and drift detection.
 - CTA XML allowlist and relative file-link validation, CI identity/state adapter, eight regression test cases.
